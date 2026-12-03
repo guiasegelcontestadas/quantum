@@ -102,7 +102,7 @@
 
             <!-- Primary CTA Box -->
             <div class="max-w-md mx-auto">
-                <a id="hero-cta-btn" href="#checkout" class="cta-btn block w-full py-4 px-6 rounded-xl gold-gradient text-zinc-950 font-extrabold text-lg sm:text-xl shadow-lg shadow-amber-500/20 hover:brightness-105 active:scale-[0.99] transition">
+                <a id="hero-cta-btn" href="https://pay.hotmart.com/E108733822I?checkoutMode=10" class="cta-btn block w-full py-4 px-6 rounded-xl gold-gradient text-zinc-950 font-extrabold text-lg sm:text-xl shadow-lg shadow-amber-500/20 hover:brightness-105 active:scale-[0.99] transition">
                     DESCARGAR LA GUÍA AHORA — $129 MXN
                 </a>
                 <div class="flex items-center justify-center gap-4 mt-3 text-xs text-zinc-400">
@@ -426,70 +426,41 @@
                 observer.observe(checkoutSection);
             }
 
-            // 3. Clic en botón principal del Hero (#hero-cta-btn) -> AddToCart
-            const heroCtaBtn = document.getElementById('hero-cta-btn');
-            if (heroCtaBtn) {
-                heroCtaBtn.addEventListener('click', function () {
-                    if (!addToCartFired) {
-                        addToCartFired = true;
-                        if (typeof fbq === 'function') {
-                            fbq('track', 'AddToCart', {
-                                content_ids: [PRODUCT_DATA.id],
-                                content_name: PRODUCT_DATA.name,
-                                content_type: 'product',
-                                value: PRODUCT_DATA.price,
-                                currency: PRODUCT_DATA.currency
-                            });
+            
+            // Clic en cualquiera de los dos botones hacia Hotmart -> InitiateCheckout
+            ['hero-cta-btn', 'buy-button'].forEach(function (btnId) {
+                const btn = document.getElementById(btnId);
+                if (btn) {
+                    btn.addEventListener('click', function () {
+                        if (!initiateCheckoutFired) {
+                            initiateCheckoutFired = true;
+                            if (typeof fbq === 'function') {
+                                fbq('track', 'InitiateCheckout', {
+                                    content_ids: [PRODUCT_DATA.id],
+                                    content_name: PRODUCT_DATA.name,
+                                    content_type: 'product',
+                                    num_items: 1,
+                                    value: PRODUCT_DATA.price,
+                                    currency: PRODUCT_DATA.currency
+                                });
+                            }
+                            if (typeof gtag === 'function') {
+                                gtag('event', 'begin_checkout', {
+                                    currency: PRODUCT_DATA.currency,
+                                    value: PRODUCT_DATA.price,
+                                    items: [{
+                                        item_id: PRODUCT_DATA.id,
+                                        item_name: PRODUCT_DATA.name,
+                                        price: PRODUCT_DATA.price,
+                                        quantity: 1
+                                    }]
+                                });
+                            }
                         }
-                        if (typeof gtag === 'function') {
-                            gtag('event', 'add_to_cart', {
-                                currency: PRODUCT_DATA.currency,
-                                value: PRODUCT_DATA.price,
-                                items: [{
-                                    item_id: PRODUCT_DATA.id,
-                                    item_name: PRODUCT_DATA.name,
-                                    price: PRODUCT_DATA.price,
-                                    quantity: 1
-                                }]
-                            });
-                        }
-                    }
-                });
-            }
-
-            // 4. Clic en botón final hacia Hotmart (#buy-button) -> InitiateCheckout
-            const buyButton = document.getElementById('buy-button');
-            if (buyButton) {
-                buyButton.addEventListener('click', function () {
-                    if (!initiateCheckoutFired) {
-                        initiateCheckoutFired = true;
-                        if (typeof fbq === 'function') {
-                            fbq('track', 'InitiateCheckout', {
-                                content_ids: [PRODUCT_DATA.id],
-                                content_name: PRODUCT_DATA.name,
-                                content_type: 'product',
-                                num_items: 1,
-                                value: PRODUCT_DATA.price,
-                                currency: PRODUCT_DATA.currency
-                            });
-                        }
-                        if (typeof gtag === 'function') {
-                            gtag('event', 'begin_checkout', {
-                                currency: PRODUCT_DATA.currency,
-                                value: PRODUCT_DATA.price,
-                                items: [{
-                                    item_id: PRODUCT_DATA.id,
-                                    item_name: PRODUCT_DATA.name,
-                                    price: PRODUCT_DATA.price,
-                                    quantity: 1
-                                }]
-                            });
-                        }
-                    }
-                });
-            }
-
-            // 5. Medición de apertura de preguntas frecuentes en GA4
+                    });
+                }
+            });
+            // 6. Medición de apertura de preguntas frecuentes en GA4
             document.querySelectorAll('details').forEach(function (faq, idx) {
                 faq.addEventListener('toggle', function () {
                     if (faq.open && typeof gtag === 'function') {
