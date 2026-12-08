@@ -478,49 +478,44 @@
             };
 
             let vcFired = false;
-            let timePassed = false;
             let scroll50Fired = false;
             let checkoutSectionViewed = false;
             let initiateCheckoutFired = false;
 
-            // 1. Filtro de calidad de tráfico: ViewContent solo tras 15s + 25% de scroll
-            setTimeout(function () {
-                timePassed = true;
-                checkScrollDepth();
-            }, 15000);
+            function firePriceViewContent() {
+                if (vcFired) return;
+                vcFired = true;
 
+                if (typeof fbq === 'function') {
+                    fbq('track', 'ViewContent', {
+                        content_ids: [PRODUCT_DATA.id],
+                        content_name: PRODUCT_DATA.name,
+                        content_type: 'product',
+                        value: PRODUCT_DATA.price,
+                        currency: PRODUCT_DATA.currency
+                    });
+                }
+
+                if (typeof gtag === 'function') {
+                    gtag('event', 'view_item', {
+                        currency: PRODUCT_DATA.currency,
+                        value: PRODUCT_DATA.price,
+                        items: [{
+                            item_id: PRODUCT_DATA.id,
+                            item_name: PRODUCT_DATA.name,
+                            item_category: PRODUCT_DATA.category,
+                            price: PRODUCT_DATA.price,
+                            quantity: 1
+                        }]
+                    });
+                }
+            }
+
+            // 1. Hito de lectura profunda (>=50% scroll) en GA4
             function checkScrollDepth() {
                 const docHeight = document.documentElement.scrollHeight - window.innerHeight;
                 const scrollPct = docHeight > 0 ? (window.scrollY / docHeight) : 1;
 
-                // Dispara ViewContent (15s + >=25% scroll)
-                if (!vcFired && timePassed && scrollPct >= 0.25) {
-                    vcFired = true;
-                    if (typeof fbq === 'function') {
-                        fbq('track', 'ViewContent', {
-                            content_ids: [PRODUCT_DATA.id],
-                            content_name: PRODUCT_DATA.name,
-                            content_type: 'product',
-                            value: PRODUCT_DATA.price,
-                            currency: PRODUCT_DATA.currency
-                        });
-                    }
-                    if (typeof gtag === 'function') {
-                        gtag('event', 'view_item', {
-                            currency: PRODUCT_DATA.currency,
-                            value: PRODUCT_DATA.price,
-                            items: [{
-                                item_id: PRODUCT_DATA.id,
-                                item_name: PRODUCT_DATA.name,
-                                item_category: PRODUCT_DATA.category,
-                                price: PRODUCT_DATA.price,
-                                quantity: 1
-                            }]
-                        });
-                    }
-                }
-
-                // Hito de lectura profunda (>=50% scroll) en GA4
                 if (!scroll50Fired && scrollPct >= 0.50) {
                     scroll50Fired = true;
                     if (typeof gtag === 'function') {
@@ -533,26 +528,40 @@
 
             window.addEventListener('scroll', checkScrollDepth, { passive: true });
 
-            // 2. Detectar cuando el usuario llega visualmente a la sección de oferta (#checkout)
+            // 2. Disparar ViewContent (y view_item) SOLO cuando llega a la sección del precio (#checkout)
             const checkoutSection = document.getElementById('checkout');
             if (checkoutSection && 'IntersectionObserver' in window) {
                 const observer = new IntersectionObserver(function (entries) {
                     entries.forEach(function (entry) {
-                        if (entry.isIntersecting && !checkoutSectionViewed) {
-                            checkoutSectionViewed = true;
-                            if (typeof gtag === 'function') {
-                                gtag('event', 'vio_seccion_precio', {
-                                    product_name: PRODUCT_DATA.name,
-                                    price_usd: PRODUCT_DATA.price
-                                });
+                        if (entry.isIntersecting) {
+                            if (!checkoutSectionViewed) {
+                                checkoutSectionViewed = true;
+                                if (typeof gtag === 'function') {
+                                    gtag('event', 'vio_seccion_precio', {
+                                        product_name: PRODUCT_DATA.name,
+                                        price_usd: PRODUCT_DATA.price
+                                    });
+                                }
                             }
+                            firePriceViewContent();
+                            observer.unobserve(checkoutSection);
                         }
                     });
                 }, { threshold: 0.35 });
                 observer.observe(checkoutSection);
+            } else {
+                // Respaldo si el navegador no soporta IntersectionObserver
+                window.addEventListener('scroll', function fallbackCheckoutCheck() {
+                    if (!checkoutSection || vcFired) return;
+                    const rect = checkoutSection.getBoundingClientRect();
+                    if (rect.top < window.innerHeight * 0.75) {
+                        checkoutSectionViewed = true;
+                        firePriceViewContent();
+                    }
+                }, { passive: true });
             }
 
-            // Clic en cualquiera de los botones hacia Hotmart -> InitiateCheckout
+            // 3. Clic en cualquiera de los botones hacia Hotmart -> InitiateCheckout
             ['hero-cta-btn', 'mid-cta-btn', 'buy-button'].forEach(function (btnId) {
                 const btn = document.getElementById(btnId);
                 if (btn) {
@@ -586,7 +595,7 @@
                 }
             });
 
-            // 6. Medición de apertura de preguntas frecuentes en GA4
+            // 4. Medición de apertura de preguntas frecuentes en GA4
             document.querySelectorAll('details').forEach(function (faq, idx) {
                 faq.addEventListener('toggle', function () {
                     if (faq.open && typeof gtag === 'function') {
