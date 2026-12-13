@@ -1,612 +1,520 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>El Algoritmo del Ex | Guía Práctica de Implementación Rápida</title>
-    <meta name="description" content="La próxima vez que tu ex te mande un 'hola' a medianoche, no improvises. Ten un criterio claro para saber si quiere volver de verdad o solo está jugando.">
-    <link rel="canonical" href="https://quantumaudioeditions.quantumaudiostudio.com/el-algoritmo-de-tu-ex/">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <meta name="p:domain_verify" content="607f6884f073a286d18f8cf2e67fb589"/>
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .gold-gradient {
-            background: linear-gradient(135deg, #d4a359 0%, #f3d096 50%, #b88438 100%);
-        }
-        .gold-text {
-            background: linear-gradient(135deg, #e5b869 0%, #fae0b4 50%, #c89242 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Algoritmo del Ex — Lee esto antes de volver a escribirle</title>
+  <meta name="description" content="Deja de rogar atención y de perder el control. Aplica un sistema frío y directo para darle la vuelta a la dinámica hoy mismo." />
+  <link rel="canonical" href="https://quantumaudioeditions.quantumaudiostudio.com/el-algoritmo-de-tu-ex/" />
+  <meta name="p:domain_verify" content="607f6884f073a286d18f8cf2e67fb589" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
 
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1809234923700376');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1809234923700376&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
-    <!-- Meta Pixel Code -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1809234923700376');
-    fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1809234923700376&ev=PageView&noscript=1"
-    /></noscript>
-    <!-- End Meta Pixel Code -->
+  <!-- Google Tag Manager -->
+  <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WB72QTWS');
+  </script>
+  <!-- End Google Tag Manager -->
 
-    <!-- Google Tag Manager -->
-    <script>
-      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-      })(window,document,'script','dataLayer','GTM-WB72QTWS');
-    </script>
-    <!-- End Google Tag Manager -->
-
-    <!-- Google Analytics 4 (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R8R4BTYSG5"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-R8R4BTYSG5');
-    </script>
+  <!-- Google Analytics 4 (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R8R4BTYSG5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R8R4BTYSG5');
+  </script>
 </head>
 <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-amber-500 selection:text-zinc-950">
 
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WB72QTWS"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WB72QTWS"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-    <!-- Top Urgency / Hook Bar -->
-    <div class="bg-amber-500/10 border-b border-amber-500/20 py-2.5 px-4 text-center">
-        <p class="text-xs sm:text-sm font-semibold tracking-wide text-amber-300">
-            ⚡ ACCESO DIGITAL INMEDIATO • GUÍA PRÁCTICA DE IMPLEMENTACIÓN RÁPIDA • $149 MXN
-        </p>
+  <!-- BARRA SUPERIOR DE ALERTA -->
+  <div class="bg-red-600 text-white text-center py-2.5 px-4 text-xs sm:text-sm font-black tracking-wide uppercase">
+    ⚠️ Si sigues haciendo lo mismo hoy, mañana ya te habrán reemplazado — Lee cada línea hasta el final
+  </div>
+
+  <!-- 1. HERO SECTION (GANCHO BRUTAL SIN BOTÓN) -->
+  <header id="sec-hero" data-section="01_hero" class="tracked-section max-w-3xl mx-auto px-5 pt-14 pb-10 text-center">
+    <span class="inline-block bg-zinc-900 border border-red-500/40 text-red-400 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-6">
+      Advertencia: Si buscas consejos tibios, cierra esta página
+    </span>
+    <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight text-white mb-6">
+      Mientras tú sigues revisando su última conexión a las 3 AM, <span class="text-amber-400">alguien más ya está ocupando tu lugar</span>
+    </h1>
+    <p class="text-base sm:text-xl text-zinc-300 leading-relaxed mb-6">
+      Suena crudo, pero es la verdad que nadie tiene las agallas de decirte: cada mensaje impulsivo, cada "hola, ¿cómo estás?" disfrazado y cada vez que le das atención gratis, <strong>estás cavando tu propia tumba emocional</strong>.
+    </p>
+    <p class="text-sm sm:text-base text-zinc-400">
+      Pero espera: no estoy aquí para prometerte textos mágicos que hagan que regrese de rodillas mañana por la mañana o para que cambie de actitud magicamente. Lo que sí te voy a mostrar en los próximos 3 minutos es cómo una persona común sin ser psicólogo, sin rogar y sin hacer el ridículo aplica un sistema frío para darle la vuelta al tablero hoy mismo.
+    </p>
+  </header>
+
+  <!-- 2. AGITACIÓN EMOCIONAL PESADA (EL GOLPE AL EGO Y AL FUTURO) -->
+  <section id="sec-agitacion" data-section="02_agitacion" class="tracked-section bg-zinc-900/70 border-y border-zinc-800 py-14 px-5">
+    <div class="max-w-3xl mx-auto space-y-6 text-zinc-300 text-base sm:text-lg leading-relaxed">
+      <h2 class="text-2xl sm:text-3xl font-black text-white text-center mb-6">
+        Seamos brutalmente honestos... ¿hasta cuándo vas a seguir así?
+      </h2>
+      <p>
+        Imagínate esto dentro de 6 meses o un año: tú sigues exactamente igual, stalkeando sus historias desde una cuenta falsa, sintiendo ese nudo asqueroso en el estómago cuando ves que está "en línea" pero no te contesta, y preguntándote qué hiciste mal.
+      </p>
+      <p>
+        Mientras tanto, esa persona que juraba quererte <strong>ya subió foto con alguien más</strong>. Se ríe con otra persona, sale a cenar con otra persona, y a ti ni siquiera te recuerda con respeto, te recuerda como el/la que rogó, el/la que estuvo ahí disponible cada vez que le dio la gana tirarte una migaja de atención.
+      </p>
+      <div class="bg-red-950/30 border-l-4 border-red-500 p-5 rounded-r-xl text-white font-semibold">
+        ¿Eso es lo que quieres para tu vida? ¿Seguir siendo la opción de reserva o el entretenimiento de alguien que ya te perdió el respeto?
+      </div>
+      <p>
+        Si no cortas ese patrón <strong>HOY</strong>, cada día que pasa te vuelves más invisible y más fácil de olvidar. El tiempo no juega a tu favor cuando estás jugando mal tus cartas. Cada hora que pasas dudando es una hora más en la que la otra persona confirma que te tiene en la bolsa y que puede hacer contigo lo que quiera.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. ENEMIGO COMÚN & ABSOLUCIÓN DE CULPA -->
+  <section id="sec-enemigo" data-section="03_enemigo_comun" class="tracked-section max-w-4xl mx-auto px-5 py-16">
+    <div class="text-center mb-10">
+      <h2 class="text-2xl sm:text-4xl font-black text-white mb-4">
+        La verdad que los "gurús" de TikTok te ocultan
+      </h2>
+      <p class="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto">
+        No fallaste tú por querer luchar por la relación. Fallaste porque te metieron en la cabeza reglas estúpidas que solo funcionan en películas, no en la vida real.
+      </p>
     </div>
 
-    <!-- Hero Section (Above the Fold) -->
-    <header class="relative overflow-hidden pt-10 pb-14 sm:pt-16 sm:pb-20 px-4 sm:px-6 border-b border-zinc-800/80">
-        <div class="max-w-3xl mx-auto text-center">
-            <span class="inline-block px-3 py-1 mb-5 text-xs font-bold tracking-widest uppercase rounded-full bg-zinc-900 border border-amber-500/40 text-amber-400">
-                Guía Práctica de Implementación Rápida
-            </span>
+    <div class="grid md:grid-cols-2 gap-6 mb-10">
+      <div class="bg-red-950/20 border border-red-900/40 p-6 sm:p-8 rounded-2xl">
+        <h3 class="text-red-400 font-extrabold text-lg mb-4 uppercase tracking-wide">✗ Por qué te siguen ignorando</h3>
+        <ul class="space-y-3 text-sm text-zinc-300">
+          <li>• Mandar biblias explicando tus sentimientos (eso solo da lástima).</li>
+          <li>• Hacer el "contacto cero" mal hecho, esperando como perro fiel a que te hablen.</li>
+          <li>• Subir indirectas patéticas para ver si reacciona.</li>
+          <li>• Responder en 2 segundos cuando te tiran una migaja de atención.</li>
+        </ul>
+      </div>
 
-             <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-[1.15] text-white mb-6">
-                ¿Tu ex o tu casi algo te escribe de la nada, reacciona a tus historias… <span class="gold-text">pero nunca da un paso real?</span>
-            </h1>
+      <div class="bg-emerald-950/20 border border-emerald-900/40 p-6 sm:p-8 rounded-2xl">
+        <h3 class="text-emerald-400 font-extrabold text-lg mb-4 uppercase tracking-wide">✓ El Algoritmo del Ex</h3>
+        <ul class="space-y-3 text-sm text-zinc-300">
+          <li>• Lectura fría de sus señales reales (sin autoengaños).</li>
+          <li>• Cortas de tajo la desesperación y recuperas tu valor en días.</li>
+          <li>• Sabes exactamente qué contestar (y qué callar) ante cualquier mensaje.</li>
+          <li>• Obligas a la otra persona a notar que ya no tiene el control sobre ti.</li>
+        </ul>
+      </div>
+    </div>
 
-            <p class="text-base sm:text-xl text-zinc-300 leading-relaxed max-w-2xl mx-auto mb-8">
-                Deja de sobreanalizar mensajes a medianoche y de vivir en espera. Ten un filtro claro para cortar la ambigüedad de inmediato, adquiere esta <strong>guía práctica</strong> y recupera el control hoy mismo.
+    <p class="text-center text-zinc-300 text-base sm:text-lg max-w-2xl mx-auto">
+      Cuando entiendes el patrón real de cómo reacciona la mente humana ante la distancia, la escasez y el cambio de postura, dejas de adivinar y empiezas a moverte con lógica fría.
+    </p>
+  </section>
+
+  <!-- 4. PRUEBA SOCIAL (INYECTADA PARA ROMPER EL ESCEPTICISMO) -->
+  <section id="sec-prueba-social" data-section="04_prueba_social" class="tracked-section bg-zinc-900/50 border-y border-zinc-800 py-14 px-5">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-center text-xl sm:text-2xl font-extrabold text-white mb-10">
+        Esto pasa cuando dejas de actuar por ansiedad y aplicas el sistema
+      </h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-zinc-950 border border-zinc-800 p-6 rounded-2xl">
+          <p class="text-zinc-300 text-sm leading-relaxed mb-4">
+            "Yo era de los que mandaba mensajes de madrugada y me dejaban en visto. Apliqué los consejos de la guía y en 5 días la dinámica cambió por completo. Ella fue la que empezó a buscarme."
+          </p>
+          <span class="text-xs font-bold text-amber-400 uppercase">— Carlos M. • 27 años</span>
+        </div>
+        <div class="bg-zinc-950 border border-zinc-800 p-6 rounded-2xl">
+          <p class="text-zinc-300 text-sm leading-relaxed mb-4">
+            "Me sentía patética revisando si estaba conectado. El Algoritmo del Ex me dio una cachetada de realidad. Recuperé mi paz y él volvió a insistir."
+          </p>
+          <span class="text-xs font-bold text-amber-400 uppercase">— Sofía R. • 24 años</span>
+        </div>
+        <div class="bg-zinc-950 border border-zinc-800 p-6 rounded-2xl">
+          <p class="text-zinc-300 text-sm leading-relaxed mb-4">
+            "Directo al grano, sin relleno barato. Lo leí en una tarde y me salvó de hacer el ridículo una vez más. Hoy tengo el control total de la situación."
+          </p>
+          <span class="text-xs font-bold text-amber-400 uppercase">— Diego L. • 31 años</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. EL MECANISMO EN 4 PASOS -->
+  <section id="sec-mecanismo" data-section="05_mecanismo_4_pasos" class="tracked-section max-w-4xl mx-auto px-5 py-16">
+    <h2 class="text-center text-2xl sm:text-3xl font-black text-white mb-4">
+      Qué vas a tener en tus manos en los próximos 2 minutos
+    </h2>
+    <p class="text-center text-zinc-400 mb-10 max-w-xl mx-auto">
+      Nada de libros eternos de 200 páginas que nunca terminas. Es un manual de ejecución rápida para aplicarlo hoy mismo:
+    </p>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+        <span class="text-amber-400 font-black text-sm uppercase">01 • Diagnóstico Crudo</span>
+        <h3 class="text-lg font-bold text-white mt-1 mb-2">En qué punto estás realmente</h3>
+        <p class="text-sm text-zinc-400">Dejas de inventarte excusas y entiendes si te están usando de respaldo o si todavía hay juego.</p>
+      </div>
+      <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+        <span class="text-amber-400 font-black text-sm uppercase">02 • Freno de Emergencia</span>
+        <h3 class="text-lg font-bold text-white mt-1 mb-2">Corta la hemorragia hoy</h3>
+        <p class="text-sm text-zinc-400">Las acciones exactas que debes parar de inmediato para dejar de matar la poca atracción que queda.</p>
+      </div>
+      <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+        <span class="text-amber-400 font-black text-sm uppercase">03 • Guiones de Respuesta</span>
+        <h3 class="text-lg font-bold text-white mt-1 mb-2">Qué decir y qué callar</h3>
+        <p class="text-sm text-zinc-400">Cómo contestar a mensajes fríos, "hola, ¿cómo has estado?" o silencios largos sin verte necesitado.</p>
+      </div>
+      <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+        <span class="text-amber-400 font-black text-sm uppercase">04 • Ejecución Inmediata</span>
+        <h3 class="text-lg font-bold text-white mt-1 mb-2">Sin relleno barato</h3>
+        <p class="text-sm text-zinc-400">Lo lees hoy en 15 minutos y desde hoy mismo cambias tu postura por completo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.5. APLICABILIDAD A CUALQUIER DINÁMICA (TUMBAR LA EXCUSA DE "MI CASO ES DIFERENTE") -->
+  <section id="sec-dinamicas" data-section="05_5_dinamicas" class="tracked-section bg-zinc-900/40 border-t border-zinc-800 py-16 px-5">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="inline-block bg-zinc-900 border border-amber-500/40 text-amber-400 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
+          No importa qué etiqueta tenga tu historia
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-black text-white mb-4">
+          Esta Guía Práctica <span class="text-amber-400">funciona en cualquier dinámica</span> donde estés perdiendo terreno
+        </h2>
+        <p class="text-zinc-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          No te engañes pensando que "lo tuyo es diferente" para seguir posponiendo. La mente humana reacciona igual ante la distancia, la falta de disponibilidad y el cambio de postura sin importar si llevan años juntos o apenas estaban empezando.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5 mb-8">
+        <div class="bg-zinc-950 border border-zinc-800 p-6 rounded-2xl">
+          <h3 class="text-white font-extrabold text-base mb-2">Ex de meses o años que se puso frío/a</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Cuando ya hay historia pero ahora te trata como un extraño, te contesta seco o ya anda coqueteando con alguien más.
+          </p>
+        </div>
+        <div class="bg-zinc-950 border border-zinc-800 p-6 rounded-2xl">
+          <h3 class="text-white font-extrabold text-base mb-2">"Casi algo" o idas y vueltas sin título</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Cuando te dan ilusiones un día, desaparecen tres y tú te quedas esperando migajas sin tener siquiera el derecho a reclamar.
+          </p>
+        </div>
+        <div class="bg-zinc-950 border border-zinc-800 p-6 rounded-2xl">
+          <h3 class="text-white font-extrabold text-base mb-2">Contacto cero, bloqueo o silencios largos</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Cuando sientes que estás hablando con una pared y no sabes si insistir o si quedarte callado.
+          </p>
+        </div>
+        <div class="bg-zinc-950 border border-zinc-800 p-6 rounded-2xl">
+          <h3 class="text-white font-extrabold text-base mb-2">Pareja actual que ya te perdió el respeto</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Cuando siguen ahí pero ya no te valoran, te toman por dado o te hacen sentir que tú tienes que rogar por lo mínimo.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-amber-500/10 border border-amber-500/40 rounded-2xl p-5 text-center">
+        <p class="text-sm sm:text-base text-zinc-200 font-semibold">
+          Si hay interés, apego, orgullo o tensión emocional de por medio, <span class="text-amber-400">el mecanismo aplica</span>. Tu excusa de "es que mi caso es especial" solo le conviene a quien hoy tiene el control sobre ti.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. POR QUÉ TAN BARATO + ANCLAJE + GARANTÍA BLINDADA + ESCASEZ -->
+  <section id="sec-garantia-escasez" data-section="06_garantia_y_escasez" class="tracked-section bg-zinc-900/80 border-t border-zinc-800 py-16 px-5">
+    <div class="max-w-3xl mx-auto space-y-8">
+      <div class="text-center">
+        <h2 class="text-2xl sm:text-3xl font-black text-white mb-4">
+          ¿Cuánto vale dejar de hacer el ridículo y cortar el autoengaño de raíz?
+        </h2>
+        <p class="text-zinc-300 text-base leading-relaxed">
+          Si te vas por lo tradicional, una sola sesión con un psicólogo o terapeuta te cuesta fácilmente más de $800 pesos y muchas veces sales con las mismas dudas con las que entraste, mientras que otros programas o asesorías de relaciones te cobran miles de pesos por darte rodeos. Pero tranquilo, no te voy a cobrar $800 MXN, ni mucho menos la mitad de eso; mi objetivo ahorita no es quitarte tu dinero duramente ganado, sino llegar al mayor número de personas posible porque es una cuestión de honor personal, ya que yo mismo pasé por todo eso. Por eso fijé un precio mínimo necesario de <strong>$149.00 MXN</strong>, solo para cubrir los costos de mantener este sitio en línea y seguir ayudando a más gente.
+        </p>
+      </div>
+
+      <!-- PUENTE DE TRANSICIÓN HACIA LA GARANTÍA -->
+      <div class="text-center pt-2">
+        <p class="text-lg sm:text-xl font-extrabold text-amber-400 tracking-tight">
+          Te propongo un trato: léelo hoy, ponlo a prueba y si no te ayuda en algo, no pagas un peso.
+        </p>
+      </div>
+
+      <!-- BLOQUE PESADO DE GARANTÍA -->
+      <div class="bg-emerald-950/30 border-2 border-emerald-500/60 rounded-2xl p-6 sm:p-8">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="bg-emerald-500 text-zinc-950 font-black text-xs px-3 py-1 rounded-full uppercase">Garantía Blindada de 7 Días</span>
+        </div>
+        <h3 class="text-xl sm:text-2xl font-black text-white mb-3">
+          Tu riesgo hoy es literalmente CERO. O te da claridad brutal, o no pagas un peso.
+        </h3>
+        <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+          Entra ahorita, descarga la guía y léela completa hoy mismo. Si sientes que no es para ti, que no te abrió los ojos o simplemente no te gustó, <strong>entras a Hotmart y pides tu reembolso al 100% sin dar explicaciones</strong>. Así de simple. No tienes absolutamente nada que perder.
+        </p>
+      </div>
+
+      <!-- DISEÑO 3: ASIMÉTRICO EN ESCRITORIO -->
+      <div class="bg-zinc-900/70 border border-zinc-800 rounded-2xl p-5 sm:p-6">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+          <span class="text-red-400 font-black text-xs uppercase tracking-wider">
+            🚨 Copias con descuento limitadas
+          </span>
+          <span class="text-amber-400 font-extrabold text-xs uppercase">
+            Mucha gente viendo esto ahorita
+          </span>
+        </div>
+
+        <div class="grid md:grid-cols-12 gap-4 items-center">
+          <div class="md:col-span-7 space-y-2.5">
+            <h3 class="text-lg sm:text-xl font-black text-white leading-snug">
+              Solo liberé un número limitado de copias a $149.00 MXN y no dudaría ni un segundo en que se agoten hoy mismo
+            </h3>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              Mucha gente está leyendo esto en este preciso momento mientras tú te quedas pensando si lo haces o no. En cuanto se acaben las copias con descuento, el precio subirá y te habrás quedado fuera como siempre. <strong class="text-white">Cada minuto que pierdes haciéndote el indeciso o la indecisa es un minuto más cerca de quedarte afuera</strong> y luego te tocará ver a la persona que más amas ser feliz con alguien más.
             </p>
+          </div>
 
-            <!-- Ebook Visual Mockup Card -->
-            <div class="max-w-sm mx-auto mb-8 bg-gradient-to-b from-zinc-900 to-zinc-950 p-4 sm:p-5 rounded-2xl border border-amber-500/30 shadow-2xl shadow-amber-950/20">
-                <div class="aspect-[4/5] rounded-xl bg-zinc-950 border border-zinc-800 overflow-hidden">
-                    <img
-                        src="../assets/producto.jpg"
-                        alt="El Algoritmo del Ex — Guía Práctica de Implementación Rápida de Quantum Digital Editions"
-                        class="w-full h-full object-cover"
-                        loading="eager"
-                        decoding="async"
-                    >
-                </div>
-            </div>
-
-            <!-- Price & Countdown Box -->
-            <div class="max-w-md mx-auto mb-6">
-                <p class="text-zinc-500 text-sm line-through">Precio regular: $199 MXN</p>
-                <div class="flex items-baseline justify-center gap-2 mt-1">
-                    <span class="text-4xl sm:text-5xl font-black text-white">$149</span>
-                    <span class="text-lg font-bold text-amber-400">MXN</span>
-                </div>
-
-                <div class="mt-4 inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs sm:text-sm text-amber-200">
-                    <span class="font-semibold">⏳ Esta oferta expira en:</span>
-                    <span class="countdown-timer font-mono font-black text-amber-400 tabular-nums tracking-wider">15:00</span>
-                    <span class="text-amber-300/90 font-medium">• Date prisa</span>
-                </div>
-            </div>
-
-            <!-- Primary CTA Box -->
-            <div class="max-w-md mx-auto">
-                <a id="hero-cta-btn" href="https://pay.hotmart.com/E108733822I?off=ydmymz9h&checkoutMode=10" class="cta-btn block w-full py-4 px-6 rounded-xl gold-gradient text-zinc-950 font-extrabold text-lg sm:text-xl shadow-lg shadow-amber-500/20 hover:brightness-105 active:scale-[0.99] transition">
-                    ¡SI! QUIERO RECUPERAR MI PODER AHORA
-                </a>
-                <div class="flex items-center justify-center gap-4 mt-3 text-xs text-zinc-400">
-                    <span>🔒 Pago 100% seguro</span>
-                    <span>•</span>
-                    <span>📱 Léelo al instante en tu celular</span>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Pain & Agitation Section (Visceral) -->
-    <section class="py-14 sm:py-20 px-4 sm:px-6 bg-zinc-900/40 border-b border-zinc-800/80">
-        <div class="max-w-2xl mx-auto">
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-white text-center mb-4">
-                Recupera el control de la relación
-            </h2>
-            <p class="text-zinc-400 text-center mb-10 text-base sm:text-lg">
-                Cada mensaje tibio te reinicia el reloj emocional mientras esa persona sigue haciendo su vida como si nada.
+          <div class="md:col-span-5 bg-red-950/35 border border-red-500/60 rounded-xl p-4 text-xs sm:text-sm text-zinc-200 leading-relaxed">
+            <p class="font-black text-amber-400 uppercase mb-1">Haz clic abajo ya:</p>
+            <p>
+              Si al abrir la página todavía te aparece a <strong class="text-white">$149.00 MXN</strong>, felicidades, todavía alcanzas copia con descuento —tómala de una vez antes de que se termine. Si ya no sale así, significa que ya se acabaron y tendrás que seguir viviendo esas dinámicas tóxicas.
             </p>
-
-            <div class="space-y-4">
-                <div class="flex items-start gap-3.5 p-4 rounded-xl bg-zinc-900 border border-zinc-800">
-                    <span class="text-amber-400 font-bold text-lg leading-none mt-0.5">✕</span>
-                    <p class="text-zinc-200 text-sm sm:text-base">Te manda un <strong>"hola"</strong> o un corazón en una historia justo cuando ya estabas empezando a sentirte mejor, y vuelves a darle vueltas.</p>
-                </div>
-                <div class="flex items-start gap-3.5 p-4 rounded-xl bg-zinc-900 border border-zinc-800">
-                    <span class="text-amber-400 font-bold text-lg leading-none mt-0.5">✕</span>
-                    <p class="text-zinc-200 text-sm sm:text-base">Llevas días aplicando <strong>Contacto Cero</strong>, pero sigues pendiente de si vio tus estados o esperando una señal.</p>
-                </div>
-                <div class="flex items-start gap-3.5 p-4 rounded-xl bg-zinc-900 border border-zinc-800">
-                    <span class="text-amber-400 font-bold text-lg leading-none mt-0.5">✕</span>
-                    <p class="text-zinc-200 text-sm sm:text-base">No sabes si su acercamiento es <strong>remordimiento genuino</strong> o solo un impulso de ego para ver que sigues ahí.</p>
-                </div>
-                <div class="flex items-start gap-3.5 p-4 rounded-xl bg-zinc-900 border border-zinc-800">
-                    <span class="text-amber-400 font-bold text-lg leading-none mt-0.5">✕</span>
-                    <p class="text-zinc-200 text-sm sm:text-base">Te da miedo poner un límite claro porque piensas que "lo vas a arruinar", y terminas aceptando <strong>migajas de atención</strong>.</p>
-                </div>
-            </div>
-
-            <!-- The Unique Mechanism / Why normal advice fails -->
-            <div class="mt-8 p-6 rounded-2xl bg-amber-500/10 border border-amber-500/30">
-                <p class="text-xs font-extrabold uppercase tracking-widest text-amber-400 mb-2">
-                    Por qué los consejos de TikTok no te funcionan
-                </p>
-                <p class="text-zinc-200 text-sm sm:text-base leading-relaxed">
-                    Hacerte el difícil o aplicar 'Contacto Cero' sin un filtro claro solo alarga la agonía: te deja esperando a ver si vuelve. Por eso existe El Algoritmo del Ex: una guía directa para aplicar la Prueba de Fuego, cortar la ambigüedad de raíz y dejar de perder tiempo.
-                </p>
-            </div>
-
-            <!-- Mid-Page CTA Box -->
-            <div class="mt-8 max-w-md mx-auto text-center">
-                <a id="mid-cta-btn" href="https://pay.hotmart.com/E108733822I?off=ydmymz9h&checkoutMode=10" class="cta-btn block w-full py-4 px-6 rounded-xl gold-gradient text-zinc-950 font-extrabold text-lg sm:text-xl shadow-lg shadow-amber-500/20 hover:brightness-105 active:scale-[0.99] transition">
-                    DESCARGAR LA GUÍA AHORA
-                </a>
-                <div class="flex items-center justify-center gap-4 mt-3 text-xs text-zinc-400">
-                    <span>🔒 Pago 100% seguro</span>
-                    <span>•</span>
-                    <span>📱 Léelo al instante en tu celular</span>
-                </div>
-            </div>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- What's Inside (5 Modules Focused on Action & Decision) -->
-    <section class="py-14 sm:py-20 px-4 sm:px-6 border-b border-zinc-800/80">
-        <div class="max-w-3xl mx-auto">
-            <div class="text-center mb-12">
-                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Qué Resuelve Por Ti</span>
-                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">
-                    5 Módulos Para Recuperar Tu Poder
-                </h2>
-                <p class="text-zinc-400 mt-3 text-base">
-                    Cada módulo incluye un <strong>Paso Accionable</strong> concreto para aplicar hoy mismo.
-                </p>
-            </div>
+  <!-- 7. ESCASEZ, OFERTA FINAL Y EL ÚNICO BOTÓN -->
+  <section id="oferta" data-section="07_oferta_final" class="tracked-section max-w-3xl mx-auto px-5 py-16 text-center">
+    <div class="bg-zinc-900 border-2 border-amber-500 rounded-3xl p-8 sm:p-12 shadow-2xl">
+      <span class="inline-block bg-red-600 text-white text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider mb-4">
+        ⚠️ Precio promocional por tiempo limitado
+      </span>
+      <h2 class="text-2xl sm:text-4xl font-black text-white mb-4">
+        Recupera el control y tu centro hoy mismo
+      </h2>
 
-            <div class="space-y-4">
-                <!-- Module 1 -->
-                <div class="p-6 rounded-2xl bg-zinc-900/80 border border-zinc-800 hover:border-amber-500/40 transition">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-extrabold tracking-widest uppercase text-amber-400">Módulo 01</span>
-                        <span class="text-xs text-zinc-500">+ Paso Accionable</span>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">
-                        La psicología de la ambivalencia: Por qué te escribe pero no se compromete
-                    </h3>
-                    <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
-                        Deja de darle vueltas a un "hola" sin rumbo. Identifica al instante si es interés real o solo un impulso para ver si sigues ahí, y ahorra días de desgaste mental.
-                    </p>
-                </div>
+      <div class="my-8">
+        <span class="text-zinc-500 line-through text-lg font-semibold block">Valor habitual: $500 MXN</span>
+        <span class="text-5xl sm:text-6xl font-black text-amber-400 tracking-tight">$149 MXN</span>
+        <span class="block text-xs text-zinc-400 mt-2">Pago único • Acceso inmediato por correo • Garantía de 7 días</span>
+      </div>
 
-                <!-- Module 2 -->
-                <div class="p-6 rounded-2xl bg-zinc-900/80 border border-zinc-800 hover:border-amber-500/40 transition">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-extrabold tracking-widest uppercase text-amber-400">Módulo 02</span>
-                        <span class="text-xs text-zinc-500">+ Paso Accionable</span>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">
-                        El peligro del contacto cero mal aplicado y las trampas del ego
-                    </h3>
-                    <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
-                        Evita los errores típicos que te hacen quedar enganchado/a o caer en recaídas de fin de semana, protegiendo tu postura desde el primer día.
-                    </p>
-                </div>
+      <!-- ÚNICO BOTÓN DE TODA LA PÁGINA -->
+      <a id="buy-button" href="https://pay.hotmart.com/E108733822I?off=ydmymz9h&checkoutMode=10" class="cta-btn block w-full bg-amber-500 hover:bg-amber-400 text-zinc-950 font-black text-lg sm:text-xl py-5 px-6 rounded-xl shadow-lg shadow-amber-500/30 transition transform hover:-translate-y-0.5 uppercase tracking-wide">
+        QUIERO EL ALGORITMO DEL EX AHORA →
+      </a>
+    </div>
 
-                <!-- Module 3 -->
-                <div class="p-6 rounded-2xl bg-zinc-900/80 border border-zinc-800 hover:border-amber-500/40 transition">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-extrabold tracking-widest uppercase text-amber-400">Módulo 03</span>
-                        <span class="text-xs text-zinc-500">+ Paso Accionable</span>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">
-                        Señales reales vs. Ilusiones: Cómo distinguir el remordimiento de la manipulación
-                    </h3>
-                    <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
-                        No te vuelvas a ilusionar con palabras bonitas sin respaldo. Aprende a leer los hechos y a cortar falsas esperanzas antes de que te cuesten otro mes.
-                    </p>
-                </div>
+    <!-- CIERRE ACORRALADOR (CONTRASTE DE DESTINOS) -->
+    <div id="sec-cierre" data-section="08_cierre_destinos" class="tracked-section mt-12 max-w-2xl mx-auto text-zinc-400 text-sm sm:text-base leading-relaxed space-y-4">
+      <p class="text-white font-bold text-lg">
+        Ahora la decisión es tuya y nadie puede tomarla por ti:
+      </p>
+      <p>
+        Cierras esta página, sigues exactamente igual, y en unos meses ves cómo la persona que amas es feliz con alguien más mientras tú sigues atrapado en el mismo hoyo... <strong>o haces clic arriba</strong>, agarras el control de tu cabeza hoy mismo y dejas de ser el/la que ruega.
+      </p>
+      <p class="text-xs text-zinc-600 pt-6">
+        © 2026 El Algoritmo del Ex • Todos los derechos reservados.
+      </p>
+    </div>
+  </section>
 
-                <!-- Module 4 (The Key Filter) -->
-                <div class="p-6 rounded-2xl bg-zinc-900/90 border-2 border-amber-500/50 shadow-lg shadow-amber-950/20">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-extrabold tracking-widest uppercase text-amber-400">Módulo 04 • El Filtro Clave</span>
-                        <span class="text-xs font-semibold text-amber-300">Con ejemplo de respuesta</span>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">
-                        El test definitivo: La prueba de fuego para saber si quiere volver o solo juega
-                    </h3>
-                    <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
-                        No improvises qué contestar cuando reaparezca. Incluye un ejemplo concreto de cómo responder con firmeza y marcar tu límite para que muestre su postura real sin rodeos.
-                    </p>
-                </div>
+  <!-- Embudo Completo de Eventos: Meta Pixel (1809234923700376) + GA4 (G-R8R4BTYSG5) + GTM dataLayer -->
+  <script>
+    (function () {
+      const PRODUCT_DATA = {
+        id: 'algoritmo_del_ex_149mxn',
+        name: 'El Algoritmo del Ex',
+        category: 'Ebook Digital',
+        price: 149.00,
+        currency: 'MXN'
+      };
 
-                <!-- Module 5 -->
-                <div class="p-6 rounded-2xl bg-zinc-900/80 border border-zinc-800 hover:border-amber-500/40 transition">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-extrabold tracking-widest uppercase text-amber-400">Módulo 05</span>
-                        <span class="text-xs text-zinc-500">+ Paso Accionable</span>
-                    </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">
-                        Pasar la página o reconstruir: Tu plan de acción para recuperar tu poder emocional
-                    </h3>
-                    <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
-                        Sal del limbo con un plan concreto: o cierras el ciclo con cabeza fría sin mirar atrás, o marcas reglas claras si toca evaluar algo en serio.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
+      const seenSections = new Set();
+      const scrollMilestones = [25, 50, 75, 90];
+      const firedMilestones = new Set();
+      let vcFired = false;
+      let initiateCheckoutFired = false;
 
-    <!-- Testimonials Section -->
-    <section class="py-12 sm:py-16 px-4 sm:px-6 bg-zinc-900/30 border-b border-zinc-800/80">
-        <div class="max-w-3xl mx-auto">
-            <div class="text-center mb-10">
-                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Lo Que Dicen Quienes Ya Lo Aplicaron</span>
-                <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-2">
-                    Claridad real cuando más falta hace
-                </h2>
-            </div>
+      function pushToDataLayer(eventName, params) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
+      }
 
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                <div class="p-5 rounded-2xl bg-zinc-950 border border-zinc-800 flex flex-col justify-between">
-                    <p class="text-zinc-300 text-sm leading-relaxed mb-4">
-                        "Me ayudó a dejar de contestar en automático cuando me escribía tarde sin decir nada concreto. Recomiendo ampliamente esta guía me ayudó muchísimo."
-                    </p>
-                    <div class="text-xs text-amber-400/90 font-semibold">
-                        Fernanda Mendoza
-                    </div>
-                </div>
+      function trackSectionView(sectionName) {
+        if (!sectionName || seenSections.has(sectionName)) return;
+        seenSections.add(sectionName);
 
-                <div class="p-5 rounded-2xl bg-zinc-950 border border-zinc-800 flex flex-col justify-between">
-                    <p class="text-zinc-300 text-sm leading-relaxed mb-4">
-                        "Yo llevaba semanas esperando que reaccionara a mis historias. Entender el tema del ego me ahorró un montón de ansiedad en el fin de semana."
-                    </p>
-                    <div class="text-xs text-amber-400/90 font-semibold">
-                        Valeria Ríos
-                    </div>
-                </div>
+        if (typeof gtag === 'function') {
+          gtag('event', 'vio_seccion', {
+            seccion: sectionName,
+            product_name: PRODUCT_DATA.name
+          });
+        }
 
-                <div class="p-5 rounded-2xl bg-zinc-950 border border-zinc-800 flex flex-col justify-between">
-                    <p class="text-zinc-300 text-sm leading-relaxed mb-4">
-                        "Es corto, directo y sin rollo psicológico interminable. En quince minutos ya tenía claro qué hacer en lugar de seguir dándole vueltas."
-                    </p>
-                    <div class="text-xs text-amber-400/90 font-semibold">
-                        Diego Herrera
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        if (typeof fbq === 'function') {
+          fbq('trackCustom', 'VioSeccion', {
+            seccion: sectionName,
+            content_name: PRODUCT_DATA.name
+          });
+        }
 
-    <!-- Offer & Checkout Anchor Section -->
-    <section id="checkout" class="py-16 sm:py-24 px-4 sm:px-6 bg-gradient-to-b from-zinc-950 to-zinc-900">
-        <div class="max-w-lg mx-auto bg-zinc-900 border-2 border-amber-500/50 rounded-3xl p-7 sm:p-10 shadow-2xl text-center">
-            <span class="inline-block px-3 py-1 text-xs font-bold uppercase tracking-wider rounded-full bg-amber-500/15 text-amber-300 mb-4">
-                Acceso Inmediato • Descarga Digital
-            </span>
+        pushToDataLayer('vio_seccion', {
+          seccion: sectionName,
+          product_name: PRODUCT_DATA.name
+        });
+      }
 
-            <h2 class="text-2xl sm:text-3xl font-black text-white mb-2">
-                El Algoritmo del Ex
-            </h2>
-            <p class="text-zinc-400 text-sm sm:text-base mb-6">
-                Guía Práctica de Implementación Rápida 
-            </p>
+      function firePriceViewContent() {
+        if (vcFired) return;
+        vcFired = true;
 
-            <div class="bg-zinc-950/80 rounded-2xl p-5 border border-zinc-800 mb-6 text-left space-y-3 text-sm text-zinc-300">
-                <div class="flex items-center gap-2.5">
-                    <span class="text-amber-400 font-bold">✓</span>
-                    <span><strong>5 Módulos directos</strong> para descifrar señales mixtas y recuperar tu poder</span>
-                </div>
-                <div class="flex items-center gap-2.5">
-                    <span class="text-amber-400 font-bold">✓</span>
-                    <span><strong>La "Prueba de Fuego"</strong> con ejemplo concreto de respuesta y filtro</span>
-                </div>
-                <div class="flex items-center gap-2.5">
-                    <span class="text-amber-400 font-bold">✓</span>
-                    <span><strong>5 Pasos accionables</strong> para aplicar el mismo día que lo lees</span>
-                </div>
-                <div class="flex items-center gap-2.5">
-                    <span class="text-amber-400 font-bold">✓</span>
-                    <span><strong>Acceso inmediato</strong> en tu celular, tablet o computadora</span>
-                </div>
-            </div>
+        if (typeof fbq === 'function') {
+          fbq('track', 'ViewContent', {
+            content_ids: [PRODUCT_DATA.id],
+            content_name: PRODUCT_DATA.name,
+            content_type: 'product',
+            value: PRODUCT_DATA.price,
+            currency: PRODUCT_DATA.currency
+          });
+        }
 
-            <div class="mb-6">
-                <p class="text-zinc-500 text-sm line-through">Precio regular: $199 MXN</p>
-                <div class="flex items-baseline justify-center gap-2 mt-1">
-                    <span class="text-4xl sm:text-5xl font-black text-white">$149</span>
-                    <span class="text-lg font-bold text-amber-400">MXN</span>
-                </div>
-                <div class="mt-3 inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs sm:text-sm text-amber-200">
-                    <span class="font-semibold">⏳ Esta oferta expira en:</span>
-                    <span class="countdown-timer font-mono font-black text-amber-400 tabular-nums tracking-wider">15:00</span>
-                    <span class="text-amber-300/90 font-medium">• Date prisa</span>
-                </div>
-                <p class="text-xs text-zinc-400 mt-3">
-                    Cuesta menos que una salida casual y te ahorra semanas de darle vueltas.<br>
-                    Pago único • El monto se convierte automáticamente a tu moneda local al pagar
-                </p>
-            </div>
+        if (typeof gtag === 'function') {
+          gtag('event', 'view_item', {
+            currency: PRODUCT_DATA.currency,
+            value: PRODUCT_DATA.price,
+            items: [{
+              item_id: PRODUCT_DATA.id,
+              item_name: PRODUCT_DATA.name,
+              item_category: PRODUCT_DATA.category,
+              price: PRODUCT_DATA.price,
+              quantity: 1
+            }]
+          });
+        }
 
-            <!-- Link de Pago Hotmart -->
-            <a id="buy-button" href="https://pay.hotmart.com/E108733822I?off=ydmymz9h&checkoutMode=10" class="cta-btn block w-full py-4 px-6 rounded-xl gold-gradient text-zinc-950 font-black text-lg sm:text-xl shadow-xl shadow-amber-500/20 hover:brightness-105 active:scale-[0.99] transition">
-                SÍ, QUIERO DESCARGARLO YA
-            </a>
+        pushToDataLayer('view_item', {
+          currency: PRODUCT_DATA.currency,
+          value: PRODUCT_DATA.price,
+          item_id: PRODUCT_DATA.id
+        });
+      }
 
-            <div class="mt-5 pt-5 border-t border-zinc-800 text-xs text-zinc-400 space-y-2">
-                <p class="font-semibold text-zinc-300">🛡️ Garantía de Satisfacción de 7 Días</p>
-                <p>Si lees la guía y sientes que no te da claridad ni herramientas prácticas, solicitas el reembolso del 100% directamente en Hotmart sin preguntas.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ Section (Objection Handling) -->
-    <section class="py-14 px-4 sm:px-6 border-t border-zinc-800/80 bg-zinc-950">
-        <div class="max-w-2xl mx-auto">
-            <h2 class="text-xl sm:text-2xl font-extrabold text-white text-center mb-8">
-                Preguntas Frecuentes
-            </h2>
-
-            <div class="space-y-4">
-                <details class="group p-5 rounded-xl bg-zinc-900 border border-zinc-800">
-                    <summary class="font-bold text-white cursor-pointer list-none flex justify-between items-center">
-                        <span>¿Cómo recibo la guía después de pagar?</span>
-                        <span class="text-amber-400 group-open:rotate-45 transition-transform">+</span>
-                    </summary>
-                    <p class="text-zinc-400 text-sm mt-3 leading-relaxed">
-                        Inmediatamente después de confirmar tu pago en Hotmart, recibes el acceso en tu correo electrónico y puedes descargar el PDF al instante en tu teléfono o computadora.
-                    </p>
-                </details>
-
-                <details class="group p-5 rounded-xl bg-zinc-900 border border-zinc-800">
-                    <summary class="font-bold text-white cursor-pointer list-none flex justify-between items-center">
-                        <span>¿Funciona solo para un ex o también para otras dinámicas?</span>
-                        <span class="text-amber-400 group-open:rotate-45 transition-transform">+</span>
-                    </summary>
-                    <p class="text-zinc-400 text-sm mt-3 leading-relaxed">
-                        No es solo para un ex. Funciona para cualquier dinámica donde haya señales mixtas, mensajes tibios o juegos mentales como un casi algo, alguien que reaparece de la nada o una relación sin claridad.
-                    </p>
-                </details>
-
-                <details class="group p-5 rounded-xl bg-zinc-900 border border-zinc-800">
-                    <summary class="font-bold text-white cursor-pointer list-none flex justify-between items-center">
-                        <span>¿Qué métodos de pago aceptan en mi país?</span>
-                        <span class="text-amber-400 group-open:rotate-45 transition-transform">+</span>
-                    </summary>
-                    <p class="text-zinc-400 text-sm mt-3 leading-relaxed">
-                        Puedes pagar de forma segura con tarjeta de débito, crédito internacional, PayPal o los métodos de pago locales habilitados en tu país dentro de la pasarela oficial de Hotmart, con conversión automática a tu moneda.
-                    </p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-8 px-4 text-center text-xs text-zinc-500 border-t border-zinc-900">
-        <p>© 2026 Quantum Digital Editions. Todos los derechos reservados.</p>
-        <p class="mt-1">Este material es una guía educativa y de desarrollo personal; no sustituye terapia psicológica profesional.</p>
-    </footer>
-
-    <!-- Cuenta Regresiva de 15 Minutos -->
-    <script>
-        (function () {
-            const DURATION_MS = 15 * 60 * 1000;
-            const STORAGE_KEY = 'algoritmo_ex_offer_deadline_v1';
-            const timerEls = document.querySelectorAll('.countdown-timer');
-
-            function getDeadline() {
-                let deadline = Number(sessionStorage.getItem(STORAGE_KEY));
-                const now = Date.now();
-                if (!deadline || deadline <= now) {
-                    deadline = now + DURATION_MS;
-                    sessionStorage.setItem(STORAGE_KEY, String(deadline));
-                }
-                return deadline;
+      // 1. Eventos por sección al entrar al viewport
+      const sections = document.querySelectorAll('.tracked-section');
+      if (sections.length && 'IntersectionObserver' in window) {
+        const sectionObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const secName = entry.target.getAttribute('data-section');
+              trackSectionView(secName);
+              if (entry.target.id === 'oferta') {
+                firePriceViewContent();
+              }
+              sectionObserver.unobserve(entry.target);
             }
+          });
+        }, { threshold: 0.25 });
 
-            let deadline = getDeadline();
+        sections.forEach(function (sec) {
+          sectionObserver.observe(sec);
+        });
+      }
 
-            function formatTime(msLeft) {
-                const totalSeconds = Math.max(0, Math.ceil(msLeft / 1000));
-                const mins = Math.floor(totalSeconds / 60);
-                const secs = totalSeconds % 60;
-                return String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+      // 2. Hitos de profundidad de scroll en GA4 y dataLayer
+      function checkScrollDepth() {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const scrollPct = docHeight > 0 ? Math.round((window.scrollY / docHeight) * 100) : 100;
+
+        scrollMilestones.forEach(function (milestone) {
+          if (!firedMilestones.has(milestone) && scrollPct >= milestone) {
+            firedMilestones.add(milestone);
+            if (typeof gtag === 'function') {
+              gtag('event', 'scroll_profundidad', {
+                porcentaje: milestone,
+                product_name: PRODUCT_DATA.name
+              });
             }
-
-            function tick() {
-                const now = Date.now();
-                let diff = deadline - now;
-                if (diff <= 0) {
-                    deadline = now + DURATION_MS;
-                    sessionStorage.setItem(STORAGE_KEY, String(deadline));
-                    diff = DURATION_MS;
-                }
-                const formatted = formatTime(diff);
-                timerEls.forEach(function (el) {
-                    el.textContent = formatted;
-                });
-            }
-
-            tick();
-            setInterval(tick, 1000);
-        })();
-    </script>
-
-    <!-- Embudo Completo de Eventos: Meta Pixel (1809234923700376) + GA4 (G-R8R4BTYSG5) -->
-    <script>
-        (function () {
-            const PRODUCT_DATA = {
-                id: 'algoritmo_del_ex_149mxn',
-                name: 'El Algoritmo del Ex',
-                category: 'Ebook Digital',
-                price: 149.00,
-                currency: 'MXN'
-            };
-
-            let vcFired = false;
-            let scroll50Fired = false;
-            let checkoutSectionViewed = false;
-            let initiateCheckoutFired = false;
-
-            function firePriceViewContent() {
-                if (vcFired) return;
-                vcFired = true;
-
-                if (typeof fbq === 'function') {
-                    fbq('track', 'ViewContent', {
-                        content_ids: [PRODUCT_DATA.id],
-                        content_name: PRODUCT_DATA.name,
-                        content_type: 'product',
-                        value: PRODUCT_DATA.price,
-                        currency: PRODUCT_DATA.currency
-                    });
-                }
-
-                if (typeof gtag === 'function') {
-                    gtag('event', 'view_item', {
-                        currency: PRODUCT_DATA.currency,
-                        value: PRODUCT_DATA.price,
-                        items: [{
-                            item_id: PRODUCT_DATA.id,
-                            item_name: PRODUCT_DATA.name,
-                            item_category: PRODUCT_DATA.category,
-                            price: PRODUCT_DATA.price,
-                            quantity: 1
-                        }]
-                    });
-                }
-            }
-
-            // 1. Hito de lectura profunda (>=50% scroll) en GA4
-            function checkScrollDepth() {
-                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const scrollPct = docHeight > 0 ? (window.scrollY / docHeight) : 1;
-
-                if (!scroll50Fired && scrollPct >= 0.50) {
-                    scroll50Fired = true;
-                    if (typeof gtag === 'function') {
-                        gtag('event', 'lectura_50_porciento', {
-                            product_name: PRODUCT_DATA.name
-                        });
-                    }
-                }
-            }
-
-            window.addEventListener('scroll', checkScrollDepth, { passive: true });
-
-            // 2. Disparar ViewContent (y view_item) SOLO cuando llega a la sección del precio (#checkout)
-            const checkoutSection = document.getElementById('checkout');
-            if (checkoutSection && 'IntersectionObserver' in window) {
-                const observer = new IntersectionObserver(function (entries) {
-                    entries.forEach(function (entry) {
-                        if (entry.isIntersecting) {
-                            if (!checkoutSectionViewed) {
-                                checkoutSectionViewed = true;
-                                if (typeof gtag === 'function') {
-                                    gtag('event', 'vio_seccion_precio', {
-                                        product_name: PRODUCT_DATA.name,
-                                        price_mxn: PRODUCT_DATA.price
-                                    });
-                                }
-                            }
-                            firePriceViewContent();
-                            observer.unobserve(checkoutSection);
-                        }
-                    });
-                }, { threshold: 0.35 });
-                observer.observe(checkoutSection);
-            } else {
-                // Respaldo si el navegador no soporta IntersectionObserver
-                window.addEventListener('scroll', function fallbackCheckoutCheck() {
-                    if (!checkoutSection || vcFired) return;
-                    const rect = checkoutSection.getBoundingClientRect();
-                    if (rect.top < window.innerHeight * 0.75) {
-                        checkoutSectionViewed = true;
-                        firePriceViewContent();
-                    }
-                }, { passive: true });
-            }
-
-            // 3. Clic en cualquiera de los botones hacia Hotmart -> InitiateCheckout
-            ['hero-cta-btn', 'mid-cta-btn', 'buy-button'].forEach(function (btnId) {
-                const btn = document.getElementById(btnId);
-                if (btn) {
-                    btn.addEventListener('click', function () {
-                        if (!initiateCheckoutFired) {
-                            initiateCheckoutFired = true;
-                            if (typeof fbq === 'function') {
-                                fbq('track', 'InitiateCheckout', {
-                                    content_ids: [PRODUCT_DATA.id],
-                                    content_name: PRODUCT_DATA.name,
-                                    content_type: 'product',
-                                    num_items: 1,
-                                    value: PRODUCT_DATA.price,
-                                    currency: PRODUCT_DATA.currency
-                                });
-                            }
-                            if (typeof gtag === 'function') {
-                                gtag('event', 'begin_checkout', {
-                                    currency: PRODUCT_DATA.currency,
-                                    value: PRODUCT_DATA.price,
-                                    items: [{
-                                        item_id: PRODUCT_DATA.id,
-                                        item_name: PRODUCT_DATA.name,
-                                        price: PRODUCT_DATA.price,
-                                        quantity: 1
-                                    }]
-                                });
-                            }
-                        }
-                    });
-                }
+            pushToDataLayer('scroll_profundidad', {
+              porcentaje: milestone,
+              product_name: PRODUCT_DATA.name
             });
+          }
+        });
+      }
 
-            // 4. Medición de apertura de preguntas frecuentes en GA4
-            document.querySelectorAll('details').forEach(function (faq, idx) {
-                faq.addEventListener('toggle', function () {
-                    if (faq.open && typeof gtag === 'function') {
-                        gtag('event', 'abrir_faq', {
-                            faq_numero: idx + 1,
-                            product_name: PRODUCT_DATA.name
-                        });
-                    }
-                });
+      window.addEventListener('scroll', checkScrollDepth, { passive: true });
+
+      // 3. Clic en el botón hacia Hotmart -> InitiateCheckout + begin_checkout
+      const buyBtn = document.getElementById('buy-button');
+      if (buyBtn) {
+        buyBtn.addEventListener('click', function () {
+          if (!initiateCheckoutFired) {
+            initiateCheckoutFired = true;
+
+            if (typeof fbq === 'function') {
+              fbq('track', 'InitiateCheckout', {
+                content_ids: [PRODUCT_DATA.id],
+                content_name: PRODUCT_DATA.name,
+                content_type: 'product',
+                num_items: 1,
+                value: PRODUCT_DATA.price,
+                currency: PRODUCT_DATA.currency
+              });
+            }
+
+            if (typeof gtag === 'function') {
+              gtag('event', 'begin_checkout', {
+                currency: PRODUCT_DATA.currency,
+                value: PRODUCT_DATA.price,
+                items: [{
+                  item_id: PRODUCT_DATA.id,
+                  item_name: PRODUCT_DATA.name,
+                  price: PRODUCT_DATA.price,
+                  quantity: 1
+                }]
+              });
+            }
+
+            pushToDataLayer('begin_checkout', {
+              currency: PRODUCT_DATA.currency,
+              value: PRODUCT_DATA.price,
+              item_id: PRODUCT_DATA.id
             });
-        })();
-    </script>
+          }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
