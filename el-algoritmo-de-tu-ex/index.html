@@ -371,25 +371,28 @@
         window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
       }
 
+      // Dispara un evento con nombre único por sección para verlo directo en Tiempo Real
       function trackSectionView(sectionName) {
         if (!sectionName || seenSections.has(sectionName)) return;
         seenSections.add(sectionName);
 
+        const eventName = 'sec_' + sectionName; // ej: sec_01_hero, sec_02_agitacion...
+
         if (typeof gtag === 'function') {
-          gtag('event', 'vio_seccion', {
+          gtag('event', eventName, {
             seccion: sectionName,
             product_name: PRODUCT_DATA.name
           });
         }
 
         if (typeof fbq === 'function') {
-          fbq('trackCustom', 'VioSeccion', {
+          fbq('trackCustom', eventName, {
             seccion: sectionName,
             content_name: PRODUCT_DATA.name
           });
         }
 
-        pushToDataLayer('vio_seccion', {
+        pushToDataLayer(eventName, {
           seccion: sectionName,
           product_name: PRODUCT_DATA.name
         });
@@ -451,7 +454,7 @@
         });
       }
 
-      // 2. Hitos de profundidad de scroll en GA4 y dataLayer
+      // 2. Hitos de profundidad de scroll con nombre único (scroll_25, scroll_50, scroll_75, scroll_90)
       function checkScrollDepth() {
         const docHeight = document.documentElement.scrollHeight - window.innerHeight;
         const scrollPct = docHeight > 0 ? Math.round((window.scrollY / docHeight) * 100) : 100;
@@ -459,13 +462,15 @@
         scrollMilestones.forEach(function (milestone) {
           if (!firedMilestones.has(milestone) && scrollPct >= milestone) {
             firedMilestones.add(milestone);
+            const scrollEventName = 'scroll_' + milestone;
+
             if (typeof gtag === 'function') {
-              gtag('event', 'scroll_profundidad', {
+              gtag('event', scrollEventName, {
                 porcentaje: milestone,
                 product_name: PRODUCT_DATA.name
               });
             }
-            pushToDataLayer('scroll_profundidad', {
+            pushToDataLayer(scrollEventName, {
               porcentaje: milestone,
               product_name: PRODUCT_DATA.name
             });
