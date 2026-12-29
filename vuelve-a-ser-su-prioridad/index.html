@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VUELVE A SER SU PRIORIDAD - Guía Práctica de 7 Días</title>
+    <meta name="description" content="El método práctico de 7 días para recuperar su deseo, su atención y la conexión del principio — sin rogar, discutir ni perder tu dignidad.">
+    <link rel="canonical" href="https://quantumaudioeditions.quantumaudiostudio.com/vuelve-a-ser-su-prioridad/" />
+    <meta name="p:domain_verify" content="607f6884f073a286d18f8cf2e67fb589" />
+
+    <!-- Google Fonts: Playfair Display (Títulos) & Plus Jakarta Sans (Cuerpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#241412',
+                            900: '#381e1a',
+                            800: '#5c2d26',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Helper eventID para deduplicación Meta Pixel / CAPI -->
+    <script>
+        function generateEventId() {
+            return 'ev_' + Math.random().toString(36).substring(2, 12) + '_' + Date.now();
+        }
+        window.fbEventIds = {
+            PageView: generateEventId(),
+            ViewContent: generateEventId()
+        };
+    </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1809234923700376');
+    fbq('track', 'PageView', {}, { eventID: window.fbEventIds.PageView });
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1809234923700376&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-WB72QTWS');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google Analytics 4 (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R8R4BTYSG5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-R8R4BTYSG5');
+    </script>
+
+    <style>
+        /* Gradiente Hero editorial cálido para parejas (crema, rubor y terracota suave) */
+        .hero-gradient {
+            background: radial-gradient(circle at 82% 20%, rgba(194, 65, 58, 0.13), transparent 42%),
+                        radial-gradient(circle at 12% 85%, rgba(217, 119, 6, 0.14), transparent 46%),
+                        linear-gradient(135deg, #fdf7f2 0%, #f8ebe3 55%, #f2dfd5 100%);
+        }
+
+        /* Animación de pulso sutil para botones CTA */
+        @keyframes cta-pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.60);
+                transform: scale(1);
+            }
+            70% {
+                box-shadow: 0 0 0 14px rgba(16, 185, 129, 0);
+                transform: scale(1.02);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+                transform: scale(1);
+            }
+        }
+        .btn-pulse {
+            animation: cta-pulse 2.2s infinite;
+        }
+        .btn-pulse:hover {
+            animation: none;
+            transform: translateY(-2px);
+        }
+
+        /* Mockup 3D editorial del Ebook en CSS puro */
+        .book-scene {
+            perspective: 1200px;
+        }
+        .book-3d {
+            position: relative;
+            width: 260px;
+            height: 365px;
+            transform: rotateY(-18deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            transition: transform 0.5s ease;
+        }
+        .book-3d:hover {
+            transform: rotateY(-6deg) rotateX(2deg) scale(1.03);
+        }
+        .book-cover {
+            position: absolute;
+            inset: 0;
+            border-radius: 4px 12px 12px 4px;
+            background: linear-gradient(145deg, #faf2ea 0%, #f1e2d5 65%, #e8d4c3 100%);
+            box-shadow: -14px 24px 42px rgba(66, 30, 24, 0.22),
+                        inset 2px 0 8px rgba(255, 255, 255, 0.75);
+            overflow: hidden;
+            border: 1px solid rgba(180, 83, 9, 0.28);
+        }
+        .book-spine {
+            position: absolute;
+            top: 2px;
+            bottom: 2px;
+            left: -22px;
+            width: 24px;
+            background: linear-gradient(90deg, #b89f8d 0%, #d8c2b2 50%, #c4aa97 100%);
+            transform: rotateY(-90deg);
+            transform-origin: right center;
+            border-radius: 3px 0 0 3px;
+        }
+        .book-pages {
+            position: absolute;
+            top: 6px;
+            bottom: 6px;
+            right: -12px;
+            width: 14px;
+            background: repeating-linear-gradient(
+                90deg,
+                #e7ddd3,
+                #e7ddd3 1px,
+                #fffaf5 2px,
+                #d6c7b8 3px
+            );
+            transform: rotateY(90deg);
+            transform-origin: left center;
+            border-radius: 0 2px 2px 0;
+        }
+        @media (min-width: 640px) {
+            .book-3d {
+                width: 290px;
+                height: 410px;
+            }
+        }
+
+        /* Toast de prueba social */
+        .social-toast {
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased overflow-x-hidden">
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WB72QTWS"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <!-- 1. BARRA SUPERIOR FIJA DE URGENCIA -->
+    <div class="sticky top-0 z-50 bg-gradient-to-r from-rose-700 via-amber-600 to-rose-700 text-white text-center py-2.5 px-3 shadow-md">
+        <p class="text-xs sm:text-sm font-bold tracking-wide uppercase">
+            🔥 Oferta especial de lanzamiento — <span class="underline decoration-2 underline-offset-2">82% de descuento</span> por tiempo limitado
+        </p>
+    </div>
+
+    <!-- 2. HERO SECTION -->
+    <header id="sec-hero" data-section="01_hero" class="tracked-section hero-gradient text-[#2b1815] relative overflow-hidden pt-8 pb-16 sm:pt-12 sm:pb-24 border-b border-rose-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Contador Regresivo Prominente -->
+            <div class="flex flex-col items-center justify-center mb-8 sm:mb-12">
+                <p class="text-[#9f2b25] font-bold text-xs sm:text-sm uppercase tracking-widest mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    Atención: esta oferta especial expira en:
+                </p>
+                <div class="flex items-center gap-3 sm:gap-4">
+                    <div class="bg-white text-[#2b1815] rounded-xl px-5 py-3 shadow-lg min-w-[84px] text-center border border-rose-200 border-b-4 border-b-[#b83b33]">
+                        <div class="text-3xl sm:text-4xl font-extrabold leading-none tabular-nums" data-timer="min">10</div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-[#7c5852] mt-1">Minutos</div>
+                    </div>
+                    <span class="text-3xl font-bold text-[#b83b33]">:</span>
+                    <div class="bg-white text-[#2b1815] rounded-xl px-5 py-3 shadow-lg min-w-[84px] text-center border border-rose-200 border-b-4 border-b-[#b83b33]">
+                        <div class="text-3xl sm:text-4xl font-extrabold leading-none tabular-nums" data-timer="sec">00</div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-[#7c5852] mt-1">Segundos</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid Principal del Hero -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- Columna Izquierda: Copy + Beneficios + CTA (en móvil: ebook va antes que el CTA) -->
+                <div class="contents lg:block lg:col-span-7 text-center lg:text-left">
+                    <div class="order-1 lg:order-none">
+                        <div class="inline-flex items-center gap-2 bg-white/85 border border-rose-200 backdrop-blur-sm rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold text-[#7d2a24] mb-5 shadow-sm">
+                            <i class="fa-solid fa-heart text-rose-600"></i>
+                            Más de 1,600 relaciones transformadas
+                        </div>
+
+                        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] text-[#241310] mb-5">
+                            VUELVE A SER <span class="text-[#b83b33]">SU PRIORIDAD</span>
+                        </h1>
+
+                        <div class="max-w-2xl mx-auto lg:mx-0 mb-8 space-y-2.5 text-center lg:text-left">
+                            <p class="text-base sm:text-lg lg:text-xl text-[#3b221e] leading-relaxed">
+                                Transforma tu relación y recupera el amor apasionado en <strong class="text-[#241310] font-bold">solo 7 días.</strong>
+                            </p>
+                            <p class="text-sm sm:text-base lg:text-lg text-[#5d3d37] leading-relaxed">
+                                Descubre el método probado que ha salvado más de <strong class="text-[#9f2b25] font-bold">1,600 relaciones</strong> al borde de la ruptura.
+                            </p>
+                        </div>
+
+                        <!-- Grid 2x2 de 4 Beneficios -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left mb-9">
+                            <div class="bg-white/85 backdrop-blur-md border border-rose-200/80 rounded-2xl p-4 flex items-start gap-3.5 hover:bg-white transition shadow-sm">
+                                <div class="w-10 h-10 rounded-xl bg-rose-100 border border-rose-200 flex items-center justify-center shrink-0 text-[#b83b33]">
+                                    <i class="fa-solid fa-heart text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-[#241310] text-sm sm:text-base">Reconquista su interés</h3>
+                                    <p class="text-xs sm:text-sm text-[#5d3d37] mt-0.5 leading-snug">Haz que vuelva a mirarte con deseo y admiración.</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white/85 backdrop-blur-md border border-amber-200/90 rounded-2xl p-4 flex items-start gap-3.5 hover:bg-white transition shadow-sm">
+                                <div class="w-10 h-10 rounded-xl bg-amber-100 border border-amber-200 flex items-center justify-center shrink-0 text-amber-700">
+                                    <i class="fa-solid fa-fire-flame-curved text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-[#241310] text-sm sm:text-base">Reaviva la pasión</h3>
+                                    <p class="text-xs sm:text-sm text-[#5d3d37] mt-0.5 leading-snug">Técnicas simples para romper la rutina y recuperar la chispa.</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white/85 backdrop-blur-md border border-rose-200/80 rounded-2xl p-4 flex items-start gap-3.5 hover:bg-white transition shadow-sm">
+                                <div class="w-10 h-10 rounded-xl bg-[#f7e4dd] border border-[#e6c3b6] flex items-center justify-center shrink-0 text-[#8f3b2e]">
+                                    <i class="fa-solid fa-comments text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-[#241310] text-sm sm:text-base">Comunicación sin peleas</h3>
+                                    <p class="text-xs sm:text-sm text-[#5d3d37] mt-0.5 leading-snug">Transforma discusiones en conversaciones que los unen.</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white/85 backdrop-blur-md border border-emerald-200/80 rounded-2xl p-4 flex items-start gap-3.5 hover:bg-white transition shadow-sm">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-100 border border-emerald-200 flex items-center justify-center shrink-0 text-emerald-700">
+                                    <i class="fa-solid fa-shield-heart text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-[#241310] text-sm sm:text-base">Protege tu relación</h3>
+                                    <p class="text-xs sm:text-sm text-[#5d3d37] mt-0.5 leading-snug">Evita los 5 errores silenciosos que enfrían el amor.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Principal -->
+                    <div class="order-3 lg:order-none flex flex-col items-center lg:items-start gap-3">
+                        <a href="#precio-especial" class="cta-scroll btn-pulse w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm sm:text-base uppercase tracking-wide px-8 py-4 rounded-full shadow-lg shadow-emerald-900/20 transition" data-cta="01_hero_cta">
+                            <i class="fa-solid fa-hand-point-right"></i>
+                            Quiero transformar mi relación ahora
+                        </a>
+                        <div class="inline-flex items-center gap-2 bg-white text-slate-700 text-xs font-semibold px-4 py-1.5 rounded-full shadow border border-rose-100">
+                            <i class="fa-solid fa-lock text-emerald-600"></i>
+                            Pago 100% seguro con <span class="font-extrabold text-orange-600">Hotmart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Mockup 3D CSS del Ebook -->
+                <div class="order-2 lg:order-none lg:col-span-5 flex flex-col items-center justify-center mt-6 lg:mt-0">
+                    <div class="book-scene mb-7">
+                        <div class="book-3d">
+                            <div class="book-spine"></div>
+                            <div class="book-pages"></div>
+                            <div class="book-cover p-6 sm:p-7 flex flex-col justify-between">
+                                <div class="flex items-center justify-between border-b border-[#b83b33]/25 pb-3">
+                                    <span class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#9f2b25]">Edición Especial</span>
+                                    <i class="fa-solid fa-heart text-[#b83b33] text-sm"></i>
+                                </div>
+
+                                <div class="text-center my-auto py-4">
+                                    <p class="text-[11px] uppercase tracking-[0.25em] text-[#6d4c46] font-semibold mb-3">Método Comprobado</p>
+                                    <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-[#241310] leading-tight tracking-tight">
+                                        VUELVE A SER <span class="text-[#b83b33] block mt-1">SU PRIORIDAD</span>
+                                    </h2>
+                                    <div class="w-16 h-0.5 bg-gradient-to-r from-transparent via-[#b83b33] to-transparent mx-auto my-4"></div>
+                                    <p class="text-xs sm:text-sm text-[#543732] font-medium px-2">
+                                        Guía Práctica de 7 Días
+                                    </p>
+                                </div>
+
+                                <div class="text-center border-t border-[#b83b33]/25 pt-3">
+                                    <span class="inline-block bg-[#b83b33] text-[#fffaf5] text-[10px] font-extrabold uppercase tracking-[0.2em] px-3 py-1 rounded-full">
+                                        Ebook Digital
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calificación Verificada -->
+                    <div class="bg-white text-slate-800 rounded-2xl px-6 py-3 shadow-lg flex items-center gap-3 border border-rose-200/80">
+                        <div class="flex items-center text-amber-500 text-sm gap-0.5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-sm font-bold text-slate-900">4.9/5</span>
+                        <span class="text-xs text-slate-500 font-medium">(114 valoraciones verificadas)</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. SECCIÓN DE PROBLEMAS -->
+    <section id="sec-problemas" data-section="02_problemas" class="tracked-section py-16 sm:py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-rose-500 font-bold text-xs uppercase tracking-widest">Identifica el problema</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">
+                    ¿Te suena familiar alguna de estas señales?
+                </h2>
+                <div class="w-16 h-1 bg-amber-500 rounded-full mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 border-l-4 border-l-rose-500 flex items-start gap-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-rose-50 text-rose-500 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-heart-crack text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-1.5">Distanciamiento emocional</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            ¿Sientes que tu pareja ya no te mira ni te busca como antes?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 border-l-4 border-l-amber-500 flex items-start gap-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-fire text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-1.5">Pérdida de pasión</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            ¿Viven como compañeros de piso y la rutina apagó el deseo?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 border-l-4 border-l-sky-600 flex items-start gap-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-comment-slash text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-1.5">Comunicación rota</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            ¿Cualquier comentario termina en discusión o en silencio incómodo?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 border-l-4 border-l-indigo-500 flex items-start gap-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-500 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-mobile-screen-button text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-1.5">Falta de atención</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            ¿Prefiere el celular, el trabajo o cualquier distracción antes que pasar tiempo contigo?
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contador inline + CTA intermedio -->
+            <div class="max-w-xl mx-auto text-center">
+                <div class="bg-rose-50 border border-rose-200 rounded-2xl p-4 mb-6 inline-flex flex-col sm:flex-row items-center gap-2 sm:gap-4 px-6">
+                    <span class="text-rose-700 font-semibold text-sm flex items-center gap-1.5">
+                        <i class="fa-solid fa-clock"></i> Esta oferta especial expira en:
+                    </span>
+                    <span class="font-extrabold text-rose-600 text-2xl tabular-nums tracking-wider">
+                        <span data-timer="min">10</span>:<span data-timer="sec">00</span>
+                    </span>
+                </div>
+                <p class="text-rose-600 font-bold text-sm sm:text-lg mb-5">
+                    No esperes a que sea demasiado tarde - Actúa ahora antes de que tu relación se deteriore más
+                </p>
+                <div>
+                    <a href="#precio-especial" class="cta-scroll btn-pulse inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm sm:text-base uppercase tracking-wide px-8 py-4 rounded-full shadow-lg transition" data-cta="02_problemas_cta">
+                        <i class="fa-solid fa-unlock-keyhole"></i>
+                        Desbloquear acceso inmediato
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECCIÓN: NO ES SOLO UN LIBRO, ES UN PLAN DE ACCIÓN -->
+    <section id="sec-plan" data-section="03_plan_accion" class="tracked-section py-16 sm:py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mb-5">
+                No es solo un libro, es un <span class="text-rose-500">plan de acción</span>
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-10 max-w-2xl mx-auto">
+                <strong class="text-slate-900">"Vuelve a ser su prioridad"</strong> fue diseñado para darte herramientas claras, aplicables desde el día uno, que te ayudarán a:
+            </p>
+
+            <ul class="space-y-4 text-left max-w-xl mx-auto">
+                <li class="flex items-start gap-3.5 bg-slate-50 rounded-xl p-4 border border-slate-100">
+                    <i class="fa-solid fa-heart text-rose-500 text-lg mt-0.5 shrink-0"></i>
+                    <span class="text-slate-800 font-medium text-sm sm:text-base">Recuperar la mirada de deseo y admiración que tu pareja tenía al principio.</span>
+                </li>
+                <li class="flex items-start gap-3.5 bg-slate-50 rounded-xl p-4 border border-slate-100">
+                    <i class="fa-solid fa-heart text-rose-500 text-lg mt-0.5 shrink-0"></i>
+                    <span class="text-slate-800 font-medium text-sm sm:text-base">Transformar la rutina en momentos memorables que vuelvan a encender la chispa.</span>
+                </li>
+                <li class="flex items-start gap-3.5 bg-slate-50 rounded-xl p-4 border border-slate-100">
+                    <i class="fa-solid fa-heart text-rose-500 text-lg mt-0.5 shrink-0"></i>
+                    <span class="text-slate-800 font-medium text-sm sm:text-base">Convertirte en su prioridad #1 sin tener que pedirlo ni perseguir su atención.</span>
+                </li>
+                <li class="flex items-start gap-3.5 bg-slate-50 rounded-xl p-4 border border-slate-100">
+                    <i class="fa-solid fa-heart text-rose-500 text-lg mt-0.5 shrink-0"></i>
+                    <span class="text-slate-800 font-medium text-sm sm:text-base">Tener conversaciones profundas que los conecten emocionalmente de verdad.</span>
+                </li>
+                <li class="flex items-start gap-3.5 bg-slate-50 rounded-xl p-4 border border-slate-100">
+                    <i class="fa-solid fa-heart text-rose-500 text-lg mt-0.5 shrink-0"></i>
+                    <span class="text-slate-800 font-medium text-sm sm:text-base">Construir una relación sólida, respetuosa y a prueba de crisis.</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 5. SECCIÓN: ¿CÓMO FUNCIONA ESTE MÉTODO EN 7 DÍAS? (5 PASOS) -->
+    <section id="sec-metodo" data-section="04_metodo_7_dias" class="tracked-section py-16 sm:py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-widest">Paso a paso</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">
+                    ¿Cómo funciona este método en 7 días?
+                </h2>
+                <div class="w-16 h-1 bg-emerald-500 rounded-full mx-auto mt-4"></div>
+            </div>
+
+            <div class="space-y-5">
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-slate-900 text-white px-6 py-3.5 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-amber-400 text-slate-900 font-extrabold text-sm flex items-center justify-center shrink-0">1</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Detén la fuga de atracción</h3>
+                    </div>
+                    <div class="p-5 sm:p-6 flex items-center justify-between gap-4">
+                        <p class="text-slate-600 text-sm sm:text-base">Deja de cometer los errores silenciosos que alejan a tu pareja y desgastan el respeto mutuo.</p>
+                        <i class="fa-solid fa-shield-halved text-3xl text-slate-200 hidden sm:block"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-sky-900 text-white px-6 py-3.5 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-sky-300 text-slate-900 font-extrabold text-sm flex items-center justify-center shrink-0">2</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Comunicación magnética</h3>
+                    </div>
+                    <div class="p-5 sm:p-6 flex items-center justify-between gap-4">
+                        <p class="text-slate-600 text-sm sm:text-base">Aprende qué decir y cómo decirlo para que tu pareja te escuche sin ponerse a la defensiva.</p>
+                        <i class="fa-solid fa-comment-dots text-3xl text-sky-100 hidden sm:block"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-rose-800 text-white px-6 py-3.5 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-rose-300 text-slate-900 font-extrabold text-sm flex items-center justify-center shrink-0">3</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Activa los 3 disparadores del deseo</h3>
+                    </div>
+                    <div class="p-5 sm:p-6 flex items-center justify-between gap-4">
+                        <p class="text-slate-600 text-sm sm:text-base">Recupera la tensión positiva, la novedad y el interés genuino de los primeros días juntos.</p>
+                        <i class="fa-solid fa-fire-flame-curved text-3xl text-rose-100 hidden sm:block"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-emerald-800 text-white px-6 py-3.5 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-emerald-300 text-slate-900 font-extrabold text-sm flex items-center justify-center shrink-0">4</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Convierte conflictos en cercanía</h3>
+                    </div>
+                    <div class="p-5 sm:p-6 flex items-center justify-between gap-4">
+                        <p class="text-slate-600 text-sm sm:text-base">Maneja los momentos tensos con calma e inteligencia emocional para fortalecer el vínculo.</p>
+                        <i class="fa-solid fa-handshake-angle text-3xl text-emerald-100 hidden sm:block"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-amber-700 text-white px-6 py-3.5 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-amber-300 text-slate-900 font-extrabold text-sm flex items-center justify-center shrink-0">5</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Proyecto de futuro</h3>
+                    </div>
+                    <div class="p-5 sm:p-6 flex items-center justify-between gap-4">
+                        <p class="text-slate-600 text-sm sm:text-base">Inspira a tu pareja a verte nuevamente como la persona con quien quiere compartirlo todo.</p>
+                        <i class="fa-solid fa-house-heart text-3xl text-amber-100 hidden sm:block"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN DE TESTIMONIOS (2 BLOQUES) -->
+    <section id="sec-testimonios" data-section="05_testimonios" class="tracked-section py-16 sm:py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">
+                    Lo que dicen nuestros lectores
+                </h2>
+                <p class="text-slate-500 mt-2 text-sm sm:text-base">Resultados reales de personas que decidieron dar el primer paso</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-400 text-sm mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-5">
+                            "Después de 12 años juntos sentía que éramos extraños en la misma casa. Aplicando el paso 1 y 3 en menos de una semana mi esposo volvió a buscarme para cenar solos. Vale diez veces más de lo que cuesta."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                        <div class="w-10 h-10 rounded-full bg-slate-900 text-amber-400 font-bold flex items-center justify-center text-sm">MG</div>
+                        <div>
+                            <p class="font-bold text-slate-900 text-sm">María González</p>
+                            <p class="text-xs text-slate-500">42 años • Ciudad de México</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-400 text-sm mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-5">
+                            "Yo cometía el error de reclamar todo el tiempo. La guía de comunicación magnética me abrió los ojos. Ahora hablamos sin pelear y mi esposa me dice que se siente realmente escuchada."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                        <div class="w-10 h-10 rounded-full bg-slate-900 text-amber-400 font-bold flex items-center justify-center text-sm">CR</div>
+                        <div>
+                            <p class="font-bold text-slate-900 text-sm">Carlos Rodríguez</p>
+                            <p class="text-xs text-slate-500">38 años • Bogotá</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-400 text-sm mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-5">
+                            "Estábamos a nada de terminar. Me encantó que no te manda a rogar ni a fingir ser alguien más, sino a recuperar tu propia seguridad. Hoy nuestra relación es mucho más sana y cariñosa."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                        <div class="w-10 h-10 rounded-full bg-slate-900 text-amber-400 font-bold flex items-center justify-center text-sm">LM</div>
+                        <div>
+                            <p class="font-bold text-slate-900 text-sm">Laura Martínez</p>
+                            <p class="text-xs text-slate-500">29 años • Madrid</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mb-10">
+                <span class="text-emerald-600 font-bold text-xs uppercase tracking-widest">Casos de éxito</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-1">
+                    Historias reales de transformación
+                </h2>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-2">
+                        <div class="bg-rose-50/70 p-6 border-b md:border-b-0 md:border-r border-slate-200">
+                            <span class="inline-flex items-center gap-1.5 text-rose-600 font-bold text-xs uppercase tracking-wider mb-2">
+                                <i class="fa-solid fa-heart-crack"></i> Antes
+                            </span>
+                            <p class="text-slate-700 text-sm leading-relaxed">
+                                "Después de 8 años juntos, mi esposo ya no me miraba. Dormíamos dándonos la espalda y pasábamos días enteros sin conversar más allá de las cuentas de la casa."
+                            </p>
+                        </div>
+                        <div class="bg-emerald-50/60 p-6">
+                            <span class="inline-flex items-center gap-1.5 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-2">
+                                <i class="fa-solid fa-heart"></i> Después
+                            </span>
+                            <p class="text-slate-700 text-sm leading-relaxed">
+                                "En dos semanas aplicando el método volvió a buscarme y a proponer planes los fines de semana. Siento que volvimos a conectar como cuando éramos novios."
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 px-6 py-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200">
+                        <div class="text-sm font-bold text-slate-800">Ana M., 37 años <span class="text-amber-400 ml-2 text-xs">★★★★★</span></div>
+                        <span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full">
+                            <i class="fa-solid fa-circle-check"></i> Relación recuperada
+                        </span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-2">
+                        <div class="bg-rose-50/70 p-6 border-b md:border-b-0 md:border-r border-slate-200">
+                            <span class="inline-flex items-center gap-1.5 text-rose-600 font-bold text-xs uppercase tracking-wider mb-2">
+                                <i class="fa-solid fa-heart-crack"></i> Antes
+                            </span>
+                            <p class="text-slate-700 text-sm leading-relaxed">
+                                "Mi esposa se volvió distante y fría. Pasaba horas en el teléfono y cuando le preguntaba qué le pasaba, terminábamos discutiendo por cualquier cosa."
+                            </p>
+                        </div>
+                        <div class="bg-emerald-50/60 p-6">
+                            <span class="inline-flex items-center gap-1.5 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-2">
+                                <i class="fa-solid fa-heart"></i> Después
+                            </span>
+                            <p class="text-slate-700 text-sm leading-relaxed">
+                                "Cambié mi forma de acercarme con las técnicas del día 3 y 4. La tensión desapareció y ahora ella misma busca espacio para que hablemos sin distracciones."
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 px-6 py-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200">
+                        <div class="text-sm font-bold text-slate-800">Roberto S., 31 años <span class="text-amber-400 ml-2 text-xs">★★★★★</span></div>
+                        <span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full">
+                            <i class="fa-solid fa-circle-check"></i> Conexión renovada
+                        </span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-2">
+                        <div class="bg-rose-50/70 p-6 border-b md:border-b-0 md:border-r border-slate-200">
+                            <span class="inline-flex items-center gap-1.5 text-rose-600 font-bold text-xs uppercase tracking-wider mb-2">
+                                <i class="fa-solid fa-heart-crack"></i> Antes
+                            </span>
+                            <p class="text-slate-700 text-sm leading-relaxed">
+                                "Llevábamos 10 años y la intimidad prácticamente había desaparecido. Yo sentía que prefería quedarse trabajando tarde antes que llegar a casa."
+                            </p>
+                        </div>
+                        <div class="bg-emerald-50/60 p-6">
+                            <span class="inline-flex items-center gap-1.5 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-2">
+                                <i class="fa-solid fa-heart"></i> Después
+                            </span>
+                            <p class="text-slate-700 text-sm leading-relaxed">
+                                "Las dinámicas del regalo incluido y los ejercicios diarios nos ayudaron a romper la monotonía. Recuperamos el cariño y las ganas de estar juntos."
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 px-6 py-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200">
+                        <div class="text-sm font-bold text-slate-800">Carmen L., 41 años <span class="text-amber-400 ml-2 text-xs">★★★★★</span></div>
+                        <span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full">
+                            <i class="fa-solid fa-circle-check"></i> Pasión recuperada
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. BONOS EXCLUSIVOS + REGALO ESPECIAL -->
+    <section id="sec-bonos" data-section="06_bonos_regalo" class="tracked-section py-16 sm:py-20 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-widest">Incluido con tu compra de hoy</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">
+                    Bonos exclusivos gratis
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 text-center hover:shadow-md transition">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-book-open-reader text-2xl"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">Bono #1 Gratis</span>
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mt-3 mb-2">Guía de Ejercicios Prácticos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Complementa tu lectura con plantillas y retos diarios diseñados para que veas cambios desde la primera semana.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 text-center hover:shadow-md transition">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-list-check text-2xl"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">Bono #2 Gratis</span>
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mt-3 mb-2">Checklist de Conversaciones Difíciles</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Qué frases exactas evitar y cuáles usar cuando tienes que tocar un tema delicado sin que termine en pelea.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-br from-[#381e1a] to-[#5c2d26] rounded-3xl p-6 sm:p-10 text-white shadow-xl border border-amber-400/30">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-4 flex justify-center">
+                        <div class="w-40 h-48 rounded-xl bg-gradient-to-br from-amber-400 to-rose-500 p-1 shadow-2xl transform -rotate-3">
+                            <div class="w-full h-full bg-[#2b1815] rounded-lg p-4 flex flex-col items-center justify-center text-center">
+                                <i class="fa-solid fa-gift text-amber-400 text-3xl mb-3"></i>
+                                <p class="font-serif font-bold text-sm leading-tight">Reconexión en Pareja</p>
+                                <p class="text-[10px] text-amber-300 uppercase tracking-wider mt-2 font-bold">21 Dinámicas</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8 text-center md:text-left">
+                        <span class="inline-block bg-amber-400 text-slate-900 font-extrabold text-xs uppercase tracking-wider px-3.5 py-1 rounded-full mb-3">
+                            🎁 Regalo Especial Gratis
+                        </span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-2">
+                            Reconexión en Pareja: 21 Dinámicas y Juegos para Romper la Rutina
+                        </h3>
+                        <p class="text-rose-100/90 text-sm sm:text-base leading-relaxed mb-4">
+                            Al adquirir tu ebook hoy, te llevas completamente gratis esta guía práctica con actividades ligeras y divertidas para volver a reír y conectar como pareja.
+                        </p>
+                        <p class="text-amber-300 font-bold text-sm sm:text-base">
+                            Valorado en <span class="line-through text-rose-200/60">$29.99 USD</span> — <span class="text-emerald-400">HOY $0.00</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. GARANTÍA INCONDICIONAL DE 7 DÍAS -->
+    <section id="sec-garantia" data-section="07_garantia" class="tracked-section py-16 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-50 border-2 border-dashed border-emerald-400 rounded-3xl p-8 sm:p-10 text-center">
+                <div class="w-20 h-20 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-5 shadow-inner">
+                    <i class="fa-solid fa-shield-halved text-4xl"></i>
+                </div>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mb-3">
+                    Garantía Incondicional de 7 Días
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
+                    Pruébalo sin riesgo: si no notas un cambio real en tu relación o no te convence el contenido, te devolvemos el <strong class="text-slate-900">100% de tu dinero</strong> directamente desde la plataforma de Hotmart. Sin preguntas ni complicaciones.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. SECCIÓN DE PRECIO ESPECIAL (#precio-especial) -->
+    <section id="precio-especial" data-section="08_oferta_precio" class="tracked-section py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">
+                    Oferta Especial de Lanzamiento
+                </h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Acceso inmediato al método completo de 7 días + todos los bonos
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden">
+                <div class="bg-[#2b1815] text-center py-3 px-4">
+                    <span class="text-amber-400 font-extrabold text-sm tracking-widest uppercase">
+                        ¡82% de descuento por tiempo limitado!
+                    </span>
+                </div>
+
+                <div class="p-6 sm:p-10 text-center">
+                    <p class="text-slate-500 text-sm font-medium">Precio normal: <span class="line-through font-bold text-rose-500">$49.99 USD</span></p>
+                    <p class="text-slate-800 font-bold text-sm uppercase tracking-wider mt-2">Hoy por solo:</p>
+                    <div class="font-serif text-5xl sm:text-6xl font-extrabold text-slate-900 my-2">
+                        $9.00 <span class="text-xl font-sans font-bold text-slate-500">USD</span>
+                    </div>
+                    <p class="text-xs text-emerald-700 font-semibold bg-emerald-50 inline-block px-3 py-1 rounded-full mb-6">
+                        Pago único • Acceso de por vida
+                    </p>
+
+                    <ul class="text-left space-y-3 text-sm text-slate-700 border-t border-b border-slate-100 py-5 mb-6">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i>
+                            <span>Ebook digital <strong>"Vuelve a Ser Su Prioridad"</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i>
+                            <span>Bono #1: <strong>Guía de Ejercicios Prácticos</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i>
+                            <span>Bono #2: <strong>Checklist de Conversaciones Difíciles</strong></span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i>
+                            <span>Regalo: <strong>21 Dinámicas y Juegos en Pareja</strong> ($29.99)</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i>
+                            <span><strong>Garantía de devolución de 7 días</strong></span>
+                        </li>
+                    </ul>
+
+                    <div class="mb-6">
+                        <p class="text-xs font-semibold text-rose-600 uppercase tracking-wider mb-1">
+                            ⚠️ Esta oferta expira en:
+                        </p>
+                        <div class="text-2xl font-extrabold text-rose-600 tabular-nums">
+                            <span data-timer="min">10</span>:<span data-timer="sec">00</span>
+                        </div>
+                    </div>
+
+                    <a href="https://pay.hotmart.com/J109226544V" target="_blank" rel="noopener noreferrer"
+                       class="btn-checkout btn-pulse w-full inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-base uppercase tracking-wide px-6 py-4 rounded-full shadow-lg transition">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Adquirir ahora por solo $9.00
+                    </a>
+
+                    <div class="mt-6 pt-5 border-t border-slate-100">
+                        <div class="flex items-center justify-center gap-4 text-2xl text-slate-400 mb-2">
+                            <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                            <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                            <i class="fa-brands fa-cc-amex" title="American Express"></i>
+                            <i class="fa-brands fa-cc-paypal" title="PayPal"></i>
+                        </div>
+                        <p class="text-xs text-slate-500 font-medium inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-lock text-emerald-600"></i>
+                            Compra protegida y procesada por <strong class="text-orange-600">Hotmart</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. SECCIÓN FINAL DE ÚLTIMA OPORTUNIDAD -->
+    <section id="sec-cierre" data-section="09_cierre_final" class="tracked-section hero-gradient text-[#2b1815] py-16 sm:py-20 text-center border-t border-rose-200/70">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="inline-block bg-rose-100 border border-rose-300 text-[#9f2b25] font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-4">
+                ⚠️ Última oportunidad
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-4 text-[#241310]">
+                No esperes a que el distanciamiento sea irreversible
+            </h2>
+            <p class="text-[#5d3d37] text-sm sm:text-base mb-6">
+                Esta oferta especial de <strong class="text-[#9f2b25]">$9.00 USD</strong> termina cuando el contador llegue a cero:
+            </p>
+
+            <div class="inline-flex items-center gap-3 bg-white/90 backdrop-blur-sm border border-rose-200 rounded-2xl px-8 py-4 mb-6 shadow-sm">
+                <span class="text-4xl font-extrabold text-[#241310] tabular-nums tracking-wider">
+                    <span data-timer="min">10</span>:<span data-timer="sec">00</span>
+                </span>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-3 text-sm font-semibold mb-8">
+                <span class="bg-white/80 border border-rose-200 px-4 py-2 rounded-lg text-[#7c5852] line-through">Antes: $49.99</span>
+                <span class="bg-[#b83b33] text-white px-4 py-2 rounded-lg font-extrabold">Ahora: $9.00</span>
+                <span class="bg-emerald-100 border border-emerald-300 text-emerald-800 px-4 py-2 rounded-lg">Ahorras: $40.99</span>
+            </div>
+
+            <a href="https://pay.hotmart.com/J109226544V" target="_blank" rel="noopener noreferrer"
+               class="btn-checkout btn-pulse inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm sm:text-base uppercase tracking-wide px-9 py-4 rounded-full shadow-xl transition">
+                <i class="fa-solid fa-heart"></i>
+                Sí, quiero recuperar su prioridad hoy
+            </a>
+
+            <p class="text-xs text-[#7c5852] mt-10">
+                © 2026 Vuelve a Ser Su Prioridad. Todos los derechos reservados. Producto digital procesado a través de Hotmart.
+            </p>
+        </div>
+    </section>
+
+    <!-- NOTIFICACIÓN FLOTANTE (TOAST) DE PRUEBA SOCIAL -->
+    <div id="social-toast" class="social-toast fixed bottom-4 left-4 z-50 max-w-[300px] bg-white border-l-4 border-emerald-500 rounded-xl shadow-2xl p-3.5 flex items-center gap-3 opacity-0 translate-y-6 pointer-events-none">
+        <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-circle-check text-lg"></i>
+        </div>
+        <div class="pr-4">
+            <p id="toast-name" class="text-xs font-bold text-slate-900">Sofía G. (Monterrey)</p>
+            <p class="text-[11px] text-slate-600 leading-tight">Acaba de adquirir <strong>Vuelve a Ser Su Prioridad</strong></p>
+            <p id="toast-time" class="text-[10px] text-emerald-600 font-semibold mt-0.5">Hace 3 minutos • Compra verificada</p>
+        </div>
+        <button id="toast-close" aria-label="Cerrar notificación" class="absolute top-1.5 right-2 text-slate-400 hover:text-slate-600 text-sm">
+            &times;
+        </button>
+    </div>
+
+    <!-- 11. JAVASCRIPT: CONTADORES, TOASTS + EMBUDO COMPLETO (META PIXEL + GA4 + GTM) -->
+    <script>
+        document.querySelectorAll('.cta-scroll').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+        const ctaName = btn.getAttribute('data-cta') || 'scroll_cta';
+
+        if (typeof gtag === 'function') {
+            gtag('event', 'cta_scroll_click', {
+                cta_name: ctaName,
+                destino: '#precio-especial',
+                product_name: PRODUCT_DATA.name
+            });
+        }
+
+        pushToDataLayer('cta_scroll_click', {
+            cta_name: ctaName,
+            destino: '#precio-especial',
+            product_name: PRODUCT_DATA.name
+        });
+
+        // Opcional en Meta Pixel (solo diagnóstico, no para optimizar campañas):
+        if (typeof fbq === 'function') {
+            fbq('trackCustom', 'cta_scroll_click', {
+                cta_name: ctaName,
+                content_name: PRODUCT_DATA.name
+            });
+        }
+    });
+});
+        (function () {
+            /* 1. Contadores regresivos sincronizados (10:00 con reinicio discreto) */
+            const INITIAL_SECONDS = 10 * 60;
+            let remaining = INITIAL_SECONDS;
+
+            const minElements = document.querySelectorAll('[data-timer="min"]');
+            const secElements = document.querySelectorAll('[data-timer="sec"]');
+
+            function updateTimers() {
+                const mins = String(Math.floor(remaining / 60)).padStart(2, '0');
+                const secs = String(remaining % 60).padStart(2, '0');
+
+                minElements.forEach(el => { el.textContent = mins; });
+                secElements.forEach(el => { el.textContent = secs; });
+
+                if (remaining > 0) {
+                    remaining--;
+                } else {
+                    remaining = INITIAL_SECONDS;
+                }
+            }
+
+            updateTimers();
+            setInterval(updateTimers, 1000);
+
+            /* 2. Notificaciones flotantes discretas (Toast cada 18s) */
+            const buyers = [
+                { name: 'Sofía G. (Monterrey)', time: 'Hace 2 minutos' },
+                { name: 'Diego R. (Bogotá)', time: 'Hace 4 minutos' },
+                { name: 'Valeria M. (Madrid)', time: 'Hace 5 minutos' },
+                { name: 'Alejandro P. (CDMX)', time: 'Hace 1 minuto' },
+                { name: 'Camila T. (Santiago)', time: 'Hace 6 minutos' },
+                { name: 'Lucía H. (Lima)', time: 'Hace 3 minutos' }
+            ];
+
+            let buyerIndex = 0;
+            let toastClosedManually = false;
+
+            const toast = document.getElementById('social-toast');
+            const toastName = document.getElementById('toast-name');
+            const toastTime = document.getElementById('toast-time');
+            const toastClose = document.getElementById('toast-close');
+
+            function hideToast() {
+                toast.classList.add('opacity-0', 'translate-y-6', 'pointer-events-none');
+            }
+
+            function showNextToast() {
+                if (toastClosedManually) return;
+                const buyer = buyers[buyerIndex % buyers.length];
+                buyerIndex++;
+
+                toastName.textContent = buyer.name;
+                toastTime.textContent = buyer.time + ' • Compra verificada';
+                toast.classList.remove('opacity-0', 'translate-y-6', 'pointer-events-none');
+
+                setTimeout(hideToast, 5500);
+            }
+
+            toastClose.addEventListener('click', function () {
+                toastClosedManually = true;
+                hideToast();
+            });
+
+            setTimeout(showNextToast, 6000);
+            setInterval(showNextToast, 18000);
+
+            /* 3. Embudo Completo de Eventos: Meta Pixel (1809234923700376) + GA4 (G-R8R4BTYSG5) + GTM dataLayer */
+            const PRODUCT_DATA = {
+                id: 'vuelve_a_ser_su_prioridad_9usd',
+                name: 'Vuelve a ser su prioridad',
+                category: 'Ebook Digital',
+                price: 9.00,
+                currency: 'USD'
+            };
+
+            const seenSections = new Set();
+            const scrollMilestones = [25, 50, 75, 90];
+            const firedMilestones = new Set();
+            let vcFired = false;
+            let initiateCheckoutFired = false;
+
+            function pushToDataLayer(eventName, params) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
+            }
+
+            function trackSectionView(sectionName) {
+                if (!sectionName || seenSections.has(sectionName)) return;
+                seenSections.add(sectionName);
+
+                const eventName = 'sec_' + sectionName;
+
+                if (typeof gtag === 'function') {
+                    gtag('event', eventName, {
+                        seccion: sectionName,
+                        product_name: PRODUCT_DATA.name
+                    });
+                }
+
+                if (typeof fbq === 'function') {
+                    fbq('trackCustom', eventName, {
+                        seccion: sectionName,
+                        content_name: PRODUCT_DATA.name
+                    });
+                }
+
+                pushToDataLayer(eventName, {
+                    seccion: sectionName,
+                    product_name: PRODUCT_DATA.name
+                });
+            }
+
+            function firePriceViewContent() {
+                if (vcFired) return;
+                vcFired = true;
+
+                const vcEventId = window.fbEventIds.ViewContent || generateEventId();
+                window.fbEventIds.ViewContent = vcEventId;
+
+                if (typeof fbq === 'function') {
+                    fbq('track', 'ViewContent', {
+                        content_ids: [PRODUCT_DATA.id],
+                        content_name: PRODUCT_DATA.name,
+                        content_type: 'product',
+                        value: PRODUCT_DATA.price,
+                        currency: PRODUCT_DATA.currency
+                    }, { eventID: vcEventId });
+                }
+
+                if (typeof gtag === 'function') {
+                    gtag('event', 'view_item', {
+                        currency: PRODUCT_DATA.currency,
+                        value: PRODUCT_DATA.price,
+                        items: [{
+                            item_id: PRODUCT_DATA.id,
+                            item_name: PRODUCT_DATA.name,
+                            item_category: PRODUCT_DATA.category,
+                            price: PRODUCT_DATA.price,
+                            quantity: 1
+                        }]
+                    });
+                }
+
+                pushToDataLayer('view_item', {
+                    currency: PRODUCT_DATA.currency,
+                    value: PRODUCT_DATA.price,
+                    item_id: PRODUCT_DATA.id
+                });
+            }
+
+            const sections = document.querySelectorAll('.tracked-section');
+            if (sections.length && 'IntersectionObserver' in window) {
+                const sectionObserver = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            const secName = entry.target.getAttribute('data-section');
+                            trackSectionView(secName);
+                            if (entry.target.id === 'precio-especial') {
+                                firePriceViewContent();
+                            }
+                            sectionObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.25 });
+
+                sections.forEach(function (sec) {
+                    sectionObserver.observe(sec);
+                });
+            }
+
+            function checkScrollDepth() {
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const scrollPct = docHeight > 0 ? Math.round((window.scrollY / docHeight) * 100) : 100;
+
+                scrollMilestones.forEach(function (milestone) {
+                    if (!firedMilestones.has(milestone) && scrollPct >= milestone) {
+                        firedMilestones.add(milestone);
+                        const scrollEventName = 'scroll_' + milestone;
+
+                        if (typeof gtag === 'function') {
+                            gtag('event', scrollEventName, {
+                                porcentaje: milestone,
+                                product_name: PRODUCT_DATA.name
+                            });
+                        }
+                        pushToDataLayer(scrollEventName, {
+                            porcentaje: milestone,
+                            product_name: PRODUCT_DATA.name
+                        });
+                    }
+                });
+            }
+
+            window.addEventListener('scroll', checkScrollDepth, { passive: true });
+
+            const checkoutButtons = document.querySelectorAll('.btn-checkout');
+            checkoutButtons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    if (!initiateCheckoutFired) {
+                        initiateCheckoutFired = true;
+                        const checkoutEventId = generateEventId();
+                        window.fbEventIds.InitiateCheckout = checkoutEventId;
+
+                        if (typeof fbq === 'function') {
+                            fbq('track', 'InitiateCheckout', {
+                                content_ids: [PRODUCT_DATA.id],
+                                content_name: PRODUCT_DATA.name,
+                                content_type: 'product',
+                                num_items: 1,
+                                value: PRODUCT_DATA.price,
+                                currency: PRODUCT_DATA.currency
+                            }, { eventID: checkoutEventId });
+                        }
+
+                        if (typeof gtag === 'function') {
+                            gtag('event', 'begin_checkout', {
+                                currency: PRODUCT_DATA.currency,
+                                value: PRODUCT_DATA.price,
+                                items: [{
+                                    item_id: PRODUCT_DATA.id,
+                                    item_name: PRODUCT_DATA.name,
+                                    price: PRODUCT_DATA.price,
+                                    quantity: 1
+                                }]
+                            });
+                        }
+
+                        pushToDataLayer('begin_checkout', {
+                            currency: PRODUCT_DATA.currency,
+                            value: PRODUCT_DATA.price,
+                            item_id: PRODUCT_DATA.id
+                        });
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
