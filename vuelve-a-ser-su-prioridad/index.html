@@ -914,36 +914,8 @@
             &times;
         </button>
     </div>
-
-    <!-- 11. JAVASCRIPT: CONTADORES, TOASTS + EMBUDO COMPLETO (META PIXEL + GA4 + GTM) -->
+   <!-- 11. JAVASCRIPT: CONTADORES, TOASTS + EMBUDO COMPLETO (META PIXEL + GA4 + GTM) -->
     <script>
-        document.querySelectorAll('.cta-scroll').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-        const ctaName = btn.getAttribute('data-cta') || 'scroll_cta';
-
-        if (typeof gtag === 'function') {
-            gtag('event', 'cta_scroll_click', {
-                cta_name: ctaName,
-                destino: '#precio-especial',
-                product_name: PRODUCT_DATA.name
-            });
-        }
-
-        pushToDataLayer('cta_scroll_click', {
-            cta_name: ctaName,
-            destino: '#precio-especial',
-            product_name: PRODUCT_DATA.name
-        });
-
-        // Opcional en Meta Pixel (solo diagnóstico, no para optimizar campañas):
-        if (typeof fbq === 'function') {
-            fbq('trackCustom', 'cta_scroll_click', {
-                cta_name: ctaName,
-                content_name: PRODUCT_DATA.name
-            });
-        }
-    });
-});
         (function () {
             /* 1. Contadores regresivos sincronizados (10:00 con reinicio discreto) */
             const INITIAL_SECONDS = 10 * 60;
@@ -1176,6 +1148,34 @@
                             currency: PRODUCT_DATA.currency,
                             value: PRODUCT_DATA.price,
                             item_id: PRODUCT_DATA.id
+                        });
+                    }
+                });
+            });
+
+            /* 4. Registro de los 2 botones de scroll interno (Hero y Problemas) */
+            document.querySelectorAll('.cta-scroll').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const ctaName = btn.getAttribute('data-cta') || 'scroll_cta';
+
+                    if (typeof gtag === 'function') {
+                        gtag('event', 'cta_scroll_click', {
+                            cta_name: ctaName,
+                            destino: '#precio-especial',
+                            product_name: PRODUCT_DATA.name
+                        });
+                    }
+
+                    pushToDataLayer('cta_scroll_click', {
+                        cta_name: ctaName,
+                        destino: '#precio-especial',
+                        product_name: PRODUCT_DATA.name
+                    });
+
+                    if (typeof fbq === 'function') {
+                        fbq('trackCustom', 'cta_scroll_click', {
+                            cta_name: ctaName,
+                            content_name: PRODUCT_DATA.name
                         });
                     }
                 });
